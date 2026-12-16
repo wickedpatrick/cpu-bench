@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CPU Bench — Apple vs Intel vs AMD vs Snapdragon</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Ustaw motyw przed pierwszym renderem, żeby nie mignęło.
+    try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch {}
+  </script>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="theme-switch" role="group" aria-label="Motyw">
+        <button type="button" data-theme-set="auto">Auto</button>
+        <button type="button" data-theme-set="light">Jasny</button>
+        <button type="button" data-theme-set="dark">Ciemny</button>
+      </div>
+      <h1>CPU Bench <span class="vs">Apple · Intel · AMD · Snapdragon · Android</span></h1>
+      <p class="sub">Od Apple M1 (2020) do dziś. Laptopy, desktopy i telefony w jednym rankingu.</p>
+      <p class="meta" id="meta"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls card">
+      <div class="row">
+        <div class="group">
+          <span class="label">Marka</span>
+          <div class="chips" id="brandChips"></div>
+        </div>
+        <div class="group">
+          <span class="label">Segment</span>
+          <div class="chips" id="segmentChips"></div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="group">
+          <label class="label" for="metric">Metryka</label>
+          <select id="metric"></select>
+        </div>
+        <div class="group grow">
+          <label class="label" for="search">Szukaj</label>
+          <input id="search" type="search" placeholder="np. M4, 258V, Elite, 9950X…" autocomplete="off">
+        </div>
+        <div class="group">
+          <span class="label">Bez wyniku</span>
+          <label class="toggle"><input type="checkbox" id="showMissing"> pokaż</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="card compare" id="compare" hidden></section>
+
+    <section class="card">
+      <div class="chart-head">
+        <h2>Ranking</h2>
+        <span class="hint" id="count"></span>
+      </div>
+      <div class="table-wrap">
+        <table id="table">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p>Wyniki to mediany z testów Notebookchecka (pojedyncze wyjątki opisane w notatkach). Link do źródła jest w szczegółach każdego procesora. Ten sam procesor potrafi wypaść różnie w zależności od laptopa, chłodzenia i limitów mocy.</p>
+      <p>Dane: <code>data/cpus.json</code></p>
+    </footer>
+  </main>
+
+  <div class="cmp-bar" id="cmpBar" hidden></div>
+  <script src="js/app.js" type="module"></script>
+</body>
+</html>
