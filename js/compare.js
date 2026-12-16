@@ -1,5 +1,7 @@
 // Porównanie 2–4 procesorów i prosta, jawna rekomendacja oparta o wagi profilu z data/cpus.json.
 
+import { powerBadge } from './power.js';
+
 const fmt = new Intl.NumberFormat('pl-PL');
 const fmtNum = (v) => (v == null ? '—' : fmt.format(v));
 const pct = (v) => `${v >= 0 ? '+' : ''}${Math.round(v * 100)}%`;
@@ -108,13 +110,13 @@ export function recommend(cpus, profile, metricLabel) {
     out.caveats.push('Porównujesz procesor desktopowy z laptopowym. Desktop ma dużo większy budżet mocy i chłodzenia, więc wynik laptopa mocno zależy od konkretnej obudowy.');
   }
 
-  // TDP.
-  const tdp = cpus.filter((c) => c.tdpW);
-  if (tdp.length >= 2) {
-    const hi = tdp.reduce((a, b) => (b.tdpW > a.tdpW ? b : a));
-    const lo = tdp.reduce((a, b) => (b.tdpW < a.tdpW ? b : a));
-    if (hi.tdpW >= lo.tdpW * 1.8) {
-      out.caveats.push(`${esc(short(hi))} ma dużo wyższą moc bazową (${hi.tdpW} W vs ${lo.tdpW} W u ${esc(short(lo))}). W cienkim laptopie może grzać się mocniej, być głośniejszy i nie osiągnąć pełnej wydajności.`);
+  // Moc maksymalna.
+  const powered = cpus.filter((c) => c.maxPowerW);
+  if (powered.length >= 2) {
+    const hi = powered.reduce((a, b) => (b.maxPowerW > a.maxPowerW ? b : a));
+    const lo = powered.reduce((a, b) => (b.maxPowerW < a.maxPowerW ? b : a));
+    if (hi.maxPowerW >= lo.maxPowerW * 1.8) {
+      out.caveats.push(`${esc(short(hi))} może pobierać dużo więcej mocy (${fmtNum(hi.maxPowerW)} W vs ${fmtNum(lo.maxPowerW)} W u ${esc(short(lo))}). W cienkim laptopie może grzać się mocniej, być głośniejszy i nie osiągnąć pełnej wydajności.`);
     }
   }
 
@@ -170,7 +172,8 @@ export function renderCompare(box, cpus, ctx) {
     ['Proces', (c) => esc(c.process ?? '—')],
     ['Rdzenie', cores],
     ['Maks. zegar', (c) => (c.maxClockGHz ? `${c.maxClockGHz} GHz` : '—')],
-    ['TDP', (c) => (c.tdpW ? `${c.tdpW} W` : '—')],
+    ['Moc maks.', powerBadge],
+    ['Moc bazowa (TDP)', (c) => (c.tdpW ? `${c.tdpW} W` : '—')],
     ['GPU', (c) => esc(c.gpu ?? '—')],
   ];
 

@@ -15,6 +15,7 @@ def main() -> int:
     brands = {b["id"] for b in data["brands"]}
     segments = {s["id"] for s in data["segments"]}
     metrics = {m["id"] for m in data["metrics"]}
+    power_kinds = {"turbo", "ppt", "ctdp", "device"}
     seen = set()
 
     for i, c in enumerate(data["cpus"]):
@@ -31,6 +32,13 @@ def main() -> int:
             errors.append(f"{where}: nieznany segment {c.get('segment')}")
         if c.get("released") and not re.fullmatch(r"\d{4}-\d{2}", c["released"]):
             errors.append(f"{where}: released musi mieć format YYYY-MM")
+        power, kind = c.get("maxPowerW"), c.get("maxPowerKind")
+        if power is not None and not (isinstance(power, (int, float)) and power > 0):
+            errors.append(f"{where}: maxPowerW musi być liczbą > 0 albo null")
+        elif power is not None and c.get("tdpW") and power < c["tdpW"]:
+            errors.append(f"{where}: maxPowerW < tdpW")
+        if (power is None) != (kind is None) or (kind is not None and kind not in power_kinds):
+            errors.append(f"{where}: maxPowerKind musi być jednym z {sorted(power_kinds)} (null tylko bez maxPowerW)")
         bench = c.get("bench", {})
         for k, v in bench.items():
             if k not in metrics:

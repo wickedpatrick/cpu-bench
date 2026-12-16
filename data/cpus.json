@@ -149,6 +149,8 @@
       "maxClockGHz": 3.2,
       "gpu": "7-core / 8-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2363,
         "gb6_multi": 8622,
@@ -181,6 +183,8 @@
       "maxClockGHz": 3.2,
       "gpu": "14-core / 16-core GPU",
       "tdpW": null,
+      "maxPowerW": 33.6,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2409,
         "gb6_multi": 12440,
@@ -213,6 +217,8 @@
       "maxClockGHz": 3.2,
       "gpu": "24-core / 32-core GPU",
       "tdpW": null,
+      "maxPowerW": 30,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2442,
         "gb6_multi": 12994,
@@ -245,6 +251,8 @@
       "maxClockGHz": 3.2,
       "gpu": "48-core / 64-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2455,
         "gb6_multi": 19403,
@@ -276,6 +284,8 @@
       "maxClockGHz": 3.5,
       "gpu": "8-core / 10-core GPU",
       "tdpW": null,
+      "maxPowerW": 20,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2609,
         "gb6_multi": 10083,
@@ -308,6 +318,8 @@
       "maxClockGHz": 3.5,
       "gpu": "16-core / 19-core GPU",
       "tdpW": null,
+      "maxPowerW": 34,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2663,
         "gb6_multi": 14568,
@@ -340,6 +352,8 @@
       "maxClockGHz": 3.7,
       "gpu": "30-core / 38-core GPU",
       "tdpW": null,
+      "maxPowerW": 36,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2692,
         "gb6_multi": 14863,
@@ -372,6 +386,8 @@
       "maxClockGHz": 3.5,
       "gpu": "60-core / 76-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2741,
         "gb6_multi": 22660,
@@ -404,6 +420,8 @@
       "maxClockGHz": 4.05,
       "gpu": "8-core / 10-core GPU",
       "tdpW": null,
+      "maxPowerW": 21,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3057,
         "gb6_multi": 11921,
@@ -436,6 +454,8 @@
       "maxClockGHz": 4.05,
       "gpu": "14-core / 18-core GPU",
       "tdpW": null,
+      "maxPowerW": 27,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3138,
         "gb6_multi": 15480,
@@ -468,6 +488,8 @@
       "maxClockGHz": 4.05,
       "gpu": "30-core / 40-core GPU",
       "tdpW": null,
+      "maxPowerW": 56,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3127,
         "gb6_multi": 21254,
@@ -500,6 +522,8 @@
       "maxClockGHz": 4.05,
       "gpu": "60-core / 80-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3349,
         "gb6_multi": 27929,
@@ -533,6 +557,8 @@
       "maxClockGHz": 4.46,
       "gpu": "8-core / 10-core GPU",
       "tdpW": null,
+      "maxPowerW": 24,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3747,
         "gb6_multi": 14978,
@@ -565,6 +591,8 @@
       "maxClockGHz": 4.51,
       "gpu": "16-core / 20-core GPU",
       "tdpW": null,
+      "maxPowerW": 46,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3882,
         "gb6_multi": 22527,
@@ -597,6 +625,8 @@
       "maxClockGHz": 4.51,
       "gpu": "32-core / 40-core GPU",
       "tdpW": null,
+      "maxPowerW": 57,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3880,
         "gb6_multi": 25760,
@@ -629,6 +659,8 @@
       "maxClockGHz": 4.61,
       "gpu": "8-core / 10-core GPU",
       "tdpW": null,
+      "maxPowerW": 30.5,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 4228,
         "gb6_multi": 17314,
@@ -661,6 +693,8 @@
       "maxClockGHz": 4.61,
       "gpu": "16-core / 20-core GPU",
       "tdpW": null,
+      "maxPowerW": 75,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 4298,
         "gb6_multi": 28898,
@@ -693,6 +727,8 @@
       "maxClockGHz": 4.61,
       "gpu": "32-core / 40-core GPU",
       "tdpW": null,
+      "maxPowerW": 78,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 4292,
         "gb6_multi": 29392,
@@ -725,6 +761,8 @@
       "maxClockGHz": 4.61,
       "gpu": "80-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 4336,
         "gb6_multi": 38556,
@@ -757,6 +795,8 @@
       "maxClockGHz": 4.79,
       "gpu": "12-core GPU",
       "tdpW": null,
+      "maxPowerW": 30,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 4638,
         "gb6_multi": 20865,
@@ -790,6 +830,8 @@
       "maxClockGHz": 3.1,
       "gpu": "4-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2171,
         "gb6_multi": 5064,
@@ -822,6 +864,8 @@
       "maxClockGHz": 3.23,
       "gpu": "4-core / 5-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2332,
         "gb6_multi": 5661,
@@ -854,6 +898,8 @@
       "maxClockGHz": 3.46,
       "gpu": "5-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2574,
         "gb6_multi": 6448,
@@ -886,6 +932,8 @@
       "maxClockGHz": 3.78,
       "gpu": "6-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2940,
         "gb6_multi": 7299,
@@ -918,6 +966,8 @@
       "maxClockGHz": 4.04,
       "gpu": "5-core GPU",
       "tdpW": null,
+      "maxPowerW": 9,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 3288,
         "gb6_multi": 8023,
@@ -950,6 +1000,8 @@
       "maxClockGHz": 4.04,
       "gpu": "6-core GPU",
       "tdpW": null,
+      "maxPowerW": 10,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 3504,
         "gb6_multi": 8744,
@@ -982,6 +1034,8 @@
       "maxClockGHz": 4.26,
       "gpu": "5-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3671,
         "gb6_multi": 9310,
@@ -1014,6 +1068,8 @@
       "maxClockGHz": 4.26,
       "gpu": "5-core / 6-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3840,
         "gb6_multi": 9932,
@@ -1046,6 +1102,8 @@
       "maxClockGHz": 4.93,
       "gpu": "7-core GPU",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 4729,
         "gb6_multi": 12715,
@@ -1078,6 +1136,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 28,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2078,
         "gb6_multi": 6218,
@@ -1111,6 +1171,8 @@
       "maxClockGHz": 4.2,
       "gpu": "Iris Xe (80 EU)",
       "tdpW": 28,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1853,
         "gb6_multi": 5921,
@@ -1144,6 +1206,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 28,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2142,
         "gb6_multi": 6624,
@@ -1177,6 +1241,8 @@
       "maxClockGHz": 4.5,
       "gpu": "UHD Graphics (16 EU)",
       "tdpW": 45,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2090,
         "gb6_multi": 6317,
@@ -1210,6 +1276,8 @@
       "maxClockGHz": 4.6,
       "gpu": "UHD Graphics (32 EU)",
       "tdpW": 45,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2192,
         "gb6_multi": 9254,
@@ -1243,6 +1311,8 @@
       "maxClockGHz": 5.0,
       "gpu": "UHD Graphics (32 EU)",
       "tdpW": 55,
+      "maxPowerW": 65,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2250,
         "gb6_multi": 9970,
@@ -1276,6 +1346,8 @@
       "maxClockGHz": 5.3,
       "gpu": "UHD Graphics 750 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 250,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2625,
         "gb6_multi": 13521,
@@ -1309,6 +1381,8 @@
       "maxClockGHz": 4.4,
       "gpu": "Iris Xe (80 EU)",
       "tdpW": 15,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2094,
         "gb6_multi": 6874,
@@ -1342,6 +1416,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 15,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2319,
         "gb6_multi": 8273,
@@ -1375,6 +1451,8 @@
       "maxClockGHz": 4.4,
       "gpu": "Iris Xe (80 EU)",
       "tdpW": 28,
+      "maxPowerW": 64,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2209,
         "gb6_multi": 10364,
@@ -1408,6 +1486,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 28,
+      "maxPowerW": 64,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2424,
         "gb6_multi": 9532,
@@ -1441,6 +1521,8 @@
       "maxClockGHz": 4.4,
       "gpu": "UHD Graphics (48 EU)",
       "tdpW": 45,
+      "maxPowerW": 95,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2237,
         "gb6_multi": 8123,
@@ -1474,6 +1556,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 45,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2464,
         "gb6_multi": 11748,
@@ -1507,6 +1591,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 45,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2384,
         "gb6_multi": 10338,
@@ -1540,6 +1626,8 @@
       "maxClockGHz": 5.0,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 55,
+      "maxPowerW": 157,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2564,
         "gb6_multi": 13931,
@@ -1573,6 +1661,8 @@
       "maxClockGHz": 4.9,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 150,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2629,
         "gb6_multi": 12969,
@@ -1606,6 +1696,8 @@
       "maxClockGHz": 5.0,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 190,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2580,
         "gb6_multi": 16200,
@@ -1639,6 +1731,8 @@
       "maxClockGHz": 5.2,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 241,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2715,
         "gb6_multi": 17450,
@@ -1672,6 +1766,8 @@
       "maxClockGHz": 4.6,
       "gpu": "Iris Xe (80 EU)",
       "tdpW": 15,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2260,
         "gb6_multi": 8597,
@@ -1705,6 +1801,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 15,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2505,
         "gb6_multi": 8908,
@@ -1738,6 +1836,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 28,
+      "maxPowerW": 64,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2550,
         "gb6_multi": 10982,
@@ -1771,6 +1871,8 @@
       "maxClockGHz": 4.9,
       "gpu": "UHD Graphics (64 EU)",
       "tdpW": 45,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2568,
         "gb6_multi": 11723,
@@ -1804,6 +1906,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 45,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2610,
         "gb6_multi": 11809,
@@ -1837,6 +1941,8 @@
       "maxClockGHz": 5.4,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 45,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2654,
         "gb6_multi": 12644,
@@ -1870,6 +1976,8 @@
       "maxClockGHz": 5.0,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 55,
+      "maxPowerW": 157,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2541,
         "gb6_multi": 11793,
@@ -1903,6 +2011,8 @@
       "maxClockGHz": 5.4,
       "gpu": "UHD Graphics (32 EU)",
       "tdpW": 55,
+      "maxPowerW": 157,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2871,
         "gb6_multi": 16712,
@@ -1936,6 +2046,8 @@
       "maxClockGHz": 5.6,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 55,
+      "maxPowerW": 157,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2882,
         "gb6_multi": 17564,
@@ -1969,6 +2081,8 @@
       "maxClockGHz": 5.1,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 181,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2750,
         "gb6_multi": 15890,
@@ -2002,6 +2116,8 @@
       "maxClockGHz": 5.4,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 253,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2962,
         "gb6_multi": 19249,
@@ -2035,6 +2151,8 @@
       "maxClockGHz": 5.8,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 253,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3070,
         "gb6_multi": 20800,
@@ -2068,6 +2186,8 @@
       "maxClockGHz": 5.5,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 55,
+      "maxPowerW": 157,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2884,
         "gb6_multi": 15765,
@@ -2101,6 +2221,8 @@
       "maxClockGHz": 5.8,
       "gpu": "UHD Graphics (32 EU)",
       "tdpW": 55,
+      "maxPowerW": 157,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3013,
         "gb6_multi": 17606,
@@ -2134,6 +2256,8 @@
       "maxClockGHz": 5.3,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 181,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2879,
         "gb6_multi": 17409,
@@ -2167,6 +2291,8 @@
       "maxClockGHz": 5.6,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 253,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2922,
         "gb6_multi": 19147,
@@ -2200,6 +2326,8 @@
       "maxClockGHz": 6.0,
       "gpu": "UHD Graphics 770 (32 EU)",
       "tdpW": 125,
+      "maxPowerW": 253,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3243,
         "gb6_multi": 21397,
@@ -2233,6 +2361,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 15,
+      "maxPowerW": 57,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2312,
         "gb6_multi": 9278,
@@ -2266,6 +2396,8 @@
       "maxClockGHz": 4.9,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 15,
+      "maxPowerW": 57,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2282,
         "gb6_multi": 9441,
@@ -2299,6 +2431,8 @@
       "maxClockGHz": 4.5,
       "gpu": "Arc (7 Xe)",
       "tdpW": 28,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2279,
         "gb6_multi": 11268,
@@ -2332,6 +2466,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Arc (8 Xe)",
       "tdpW": 28,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2409,
         "gb6_multi": 12385,
@@ -2365,6 +2501,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Arc (8 Xe)",
       "tdpW": 28,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2422,
         "gb6_multi": 12230,
@@ -2398,6 +2536,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Arc (8 Xe)",
       "tdpW": 45,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2490,
         "gb6_multi": 13848,
@@ -2431,6 +2571,8 @@
       "maxClockGHz": 4.5,
       "gpu": "Arc 130V (7 Xe2)",
       "tdpW": 17,
+      "maxPowerW": 37,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2590,
         "gb6_multi": 9980,
@@ -2464,6 +2606,8 @@
       "maxClockGHz": 4.5,
       "gpu": "Arc 130V (7 Xe2)",
       "tdpW": 17,
+      "maxPowerW": 37,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2585,
         "gb6_multi": 10313,
@@ -2497,6 +2641,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Arc 140V (8 Xe2)",
       "tdpW": 17,
+      "maxPowerW": 37,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2756,
         "gb6_multi": 10962,
@@ -2530,6 +2676,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Arc 140V (8 Xe2)",
       "tdpW": 17,
+      "maxPowerW": 37,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2754,
         "gb6_multi": 10966,
@@ -2563,6 +2711,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Arc 140V (8 Xe2)",
       "tdpW": 17,
+      "maxPowerW": 37,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2833,
         "gb6_multi": 11134,
@@ -2596,6 +2746,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Arc 140V (8 Xe2)",
       "tdpW": 30,
+      "maxPowerW": 37,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2844,
         "gb6_multi": 11049,
@@ -2629,6 +2781,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 15,
+      "maxPowerW": 57,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2462,
         "gb6_multi": 10421,
@@ -2662,6 +2816,8 @@
       "maxClockGHz": 4.9,
       "gpu": "Arc 130T (7 Xe)",
       "tdpW": 28,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2733,
         "gb6_multi": 12099,
@@ -2695,6 +2851,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Arc 140T (8 Xe)",
       "tdpW": 28,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2866,
         "gb6_multi": 15223,
@@ -2728,6 +2886,8 @@
       "maxClockGHz": 5.4,
       "gpu": "Arc 140T (8 Xe)",
       "tdpW": 45,
+      "maxPowerW": 115,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2878,
         "gb6_multi": 16207,
@@ -2761,6 +2921,8 @@
       "maxClockGHz": 5.2,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 55,
+      "maxPowerW": 160,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2951,
         "gb6_multi": 17976,
@@ -2794,6 +2956,8 @@
       "maxClockGHz": 5.4,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 55,
+      "maxPowerW": 160,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3064,
         "gb6_multi": 19382,
@@ -2827,6 +2991,8 @@
       "maxClockGHz": 5.5,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 55,
+      "maxPowerW": 160,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3026,
         "gb6_multi": 19479,
@@ -2860,6 +3026,8 @@
       "maxClockGHz": 5.5,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 55,
+      "maxPowerW": 160,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3179,
         "gb6_multi": 20920,
@@ -2893,6 +3061,8 @@
       "maxClockGHz": 5.2,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 125,
+      "maxPowerW": 159,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3040,
         "gb6_multi": 17575,
@@ -2926,6 +3096,8 @@
       "maxClockGHz": 5.5,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 125,
+      "maxPowerW": 250,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3085,
         "gb6_multi": 20581,
@@ -2959,6 +3131,8 @@
       "maxClockGHz": 5.7,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 125,
+      "maxPowerW": 250,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3260,
         "gb6_multi": 21688,
@@ -2992,6 +3166,8 @@
       "maxClockGHz": 5.3,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 125,
+      "maxPowerW": 159,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3218,
         "gb6_multi": 20997,
@@ -3026,6 +3202,8 @@
       "maxClockGHz": 5.5,
       "gpu": "Intel Graphics (4 Xe)",
       "tdpW": 125,
+      "maxPowerW": 250,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3551,
         "gb6_multi": 24214,
@@ -3059,6 +3237,8 @@
       "maxClockGHz": 4.4,
       "gpu": "Intel Graphics (2 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2487,
         "gb6_multi": 8045,
@@ -3091,6 +3271,8 @@
       "maxClockGHz": 4.5,
       "gpu": "Intel Graphics (4 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2576,
         "gb6_multi": 10907,
@@ -3124,6 +3306,8 @@
       "maxClockGHz": 4.4,
       "gpu": "Intel Graphics (2 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2549,
         "gb6_multi": 8193,
@@ -3156,6 +3340,8 @@
       "maxClockGHz": 4.6,
       "gpu": "Intel Graphics (4 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2676,
         "gb6_multi": 10878,
@@ -3189,6 +3375,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Intel Graphics (4 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2717,
         "gb6_multi": 11255,
@@ -3222,6 +3410,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Intel Graphics (4 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 55,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2753,
         "gb6_multi": 11204,
@@ -3255,6 +3445,8 @@
       "maxClockGHz": 4.6,
       "gpu": "Intel Graphics (4 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 80,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2752,
         "gb6_multi": 13882,
@@ -3288,6 +3480,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Arc B370 (10 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 80,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2840,
         "gb6_multi": 13368,
@@ -3321,6 +3515,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Intel Graphics (4 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 80,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2809,
         "gb6_multi": 16386,
@@ -3354,6 +3550,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Intel Graphics (4 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 80,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2850,
         "gb6_multi": 16763,
@@ -3387,6 +3585,8 @@
       "maxClockGHz": 4.9,
       "gpu": "Intel Graphics (4 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 80,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2880,
         "gb6_multi": 16849,
@@ -3420,6 +3620,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Arc B390 (12 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 80,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2864,
         "gb6_multi": 16674,
@@ -3453,6 +3655,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Arc B390 (12 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 80,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2980,
         "gb6_multi": 16175,
@@ -3486,6 +3690,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Arc B390 (12 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 80,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2915,
         "gb6_multi": 16494,
@@ -3519,6 +3725,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Arc B390 (12 Xe3)",
       "tdpW": 25,
+      "maxPowerW": 80,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 3027,
         "gb6_multi": 17694,
@@ -3552,6 +3760,8 @@
       "maxClockGHz": 4.2,
       "gpu": "Radeon RX Vega 7 (7 CU)",
       "tdpW": 25,
+      "maxPowerW": 25,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 1885,
         "gb6_multi": 7232,
@@ -3584,6 +3794,8 @@
       "maxClockGHz": 4.4,
       "gpu": "Radeon RX Vega 8 (8 CU)",
       "tdpW": 25,
+      "maxPowerW": 25,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 1865,
         "gb6_multi": 7934,
@@ -3616,6 +3828,8 @@
       "maxClockGHz": 4.4,
       "gpu": "Radeon RX Vega 8 (8 CU)",
       "tdpW": 45,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 1991,
         "gb6_multi": 9411,
@@ -3648,6 +3862,8 @@
       "maxClockGHz": 4.6,
       "gpu": "Radeon RX Vega 8 (8 CU)",
       "tdpW": 45,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 1957,
         "gb6_multi": 9485,
@@ -3680,6 +3896,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Radeon 680M (12 CU)",
       "tdpW": 28,
+      "maxPowerW": 28,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2028,
         "gb6_multi": 8771,
@@ -3712,6 +3930,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Radeon 680M (12 CU)",
       "tdpW": 45,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2056,
         "gb6_multi": 9584,
@@ -3744,6 +3964,8 @@
       "maxClockGHz": 4.9,
       "gpu": "Radeon 680M (12 CU)",
       "tdpW": 45,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2148,
         "gb6_multi": 10340,
@@ -3776,6 +3998,8 @@
       "maxClockGHz": 4.9,
       "gpu": "Radeon 760M (8 CU)",
       "tdpW": 28,
+      "maxPowerW": 30,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2458,
         "gb6_multi": 10277,
@@ -3808,6 +4032,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Radeon 780M (12 CU)",
       "tdpW": 28,
+      "maxPowerW": 30,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2394,
         "gb6_multi": 10584,
@@ -3840,6 +4066,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Radeon 780M (12 CU)",
       "tdpW": 35,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2664,
         "gb6_multi": 13066,
@@ -3872,6 +4100,8 @@
       "maxClockGHz": 5.2,
       "gpu": "Radeon 780M (12 CU)",
       "tdpW": 35,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2630,
         "gb6_multi": 12249,
@@ -3904,6 +4134,8 @@
       "maxClockGHz": 5.4,
       "gpu": "Radeon 610M (2 CU)",
       "tdpW": 55,
+      "maxPowerW": 75,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2876,
         "gb6_multi": 16765,
@@ -3936,6 +4168,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Radeon 780M (12 CU)",
       "tdpW": 28,
+      "maxPowerW": 30,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2528,
         "gb6_multi": 10366,
@@ -3968,6 +4202,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Radeon 780M (12 CU)",
       "tdpW": 45,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2630,
         "gb6_multi": 12998,
@@ -4000,6 +4236,8 @@
       "maxClockGHz": 5.2,
       "gpu": "Radeon 780M (12 CU)",
       "tdpW": 45,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2642,
         "gb6_multi": 13195,
@@ -4032,6 +4270,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Radeon 890M (16 CU)",
       "tdpW": 28,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2880,
         "gb6_multi": 14996,
@@ -4064,6 +4304,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Radeon 890M (16 CU)",
       "tdpW": 54,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2867,
         "gb6_multi": 15220,
@@ -4096,6 +4338,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Radeon 880M (12 CU)",
       "tdpW": 28,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2815,
         "gb6_multi": 14262,
@@ -4128,6 +4372,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Radeon 860M (8 CU)",
       "tdpW": 28,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2853,
         "gb6_multi": 12835,
@@ -4160,6 +4406,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Radeon 840M (4 CU)",
       "tdpW": 28,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2782,
         "gb6_multi": 10765,
@@ -4192,6 +4440,8 @@
       "maxClockGHz": 4.6,
       "gpu": "Radeon 840M (4 CU)",
       "tdpW": 28,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2560,
         "gb6_multi": 8870,
@@ -4224,6 +4474,8 @@
       "maxClockGHz": 4.5,
       "gpu": "Radeon 820M (2 CU)",
       "tdpW": 28,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2507,
         "gb6_multi": 7758,
@@ -4256,6 +4508,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Radeon 8060S (40 CU)",
       "tdpW": 55,
+      "maxPowerW": 120,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2931,
         "gb6_multi": 17599,
@@ -4288,6 +4542,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Radeon 8050S (32 CU)",
       "tdpW": 55,
+      "maxPowerW": 120,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2901,
         "gb6_multi": 17557,
@@ -4320,6 +4576,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Radeon 8050S (32 CU)",
       "tdpW": 55,
+      "maxPowerW": 120,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2945,
         "gb6_multi": 16318,
@@ -4352,6 +4610,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Radeon 8060S (40 CU)",
       "tdpW": 55,
+      "maxPowerW": 120,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2892,
         "gb6_multi": 18378,
@@ -4384,6 +4644,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Radeon 8060S (40 CU)",
       "tdpW": 55,
+      "maxPowerW": 120,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2904,
         "gb6_multi": 15088,
@@ -4416,6 +4678,8 @@
       "maxClockGHz": 5.4,
       "gpu": "Radeon 610M (2 CU)",
       "tdpW": 55,
+      "maxPowerW": 75,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 3181,
         "gb6_multi": 19972,
@@ -4448,6 +4712,8 @@
       "maxClockGHz": 5.2,
       "gpu": "Radeon 890M (16 CU)",
       "tdpW": 54,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2775,
         "gb6_multi": 14277,
@@ -4480,6 +4746,8 @@
       "maxClockGHz": 5.2,
       "gpu": "Radeon 890M (16 CU)",
       "tdpW": 54,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2928,
         "gb6_multi": 15649,
@@ -4512,6 +4780,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Radeon 880M (12 CU)",
       "tdpW": 28,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2858,
         "gb6_multi": 14316,
@@ -4544,6 +4814,8 @@
       "maxClockGHz": 5.1,
       "gpu": "Radeon 860M (8 CU)",
       "tdpW": 28,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2914,
         "gb6_multi": 13789,
@@ -4576,6 +4848,8 @@
       "maxClockGHz": 4.6,
       "gpu": "Radeon 840M (4 CU)",
       "tdpW": 28,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2608,
         "gb6_multi": 10324,
@@ -4608,6 +4882,8 @@
       "maxClockGHz": 4.5,
       "gpu": "Radeon 840M (4 CU)",
       "tdpW": 28,
+      "maxPowerW": 54,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2551,
         "gb6_multi": 9818,
@@ -4640,6 +4916,8 @@
       "maxClockGHz": 4.5,
       "gpu": "Radeon 840M (4 CU)",
       "tdpW": 28,
+      "maxPowerW": 28,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2561,
         "gb6_multi": 7846,
@@ -4672,6 +4950,8 @@
       "maxClockGHz": 4.6,
       "gpu": null,
       "tdpW": 65,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2178,
         "gb6_multi": 9023,
@@ -4703,6 +4983,8 @@
       "maxClockGHz": 4.9,
       "gpu": null,
       "tdpW": 105,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2256,
         "gb6_multi": 13355,
@@ -4734,6 +5016,8 @@
       "maxClockGHz": 4.5,
       "gpu": null,
       "tdpW": 105,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2166,
         "gb6_multi": 12050,
@@ -4765,6 +5049,8 @@
       "maxClockGHz": 5.3,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 105,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3066,
         "gb6_multi": 13666,
@@ -4797,6 +5083,8 @@
       "maxClockGHz": 5.7,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 170,
+      "maxPowerW": 230,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 2969,
         "gb6_multi": 19807,
@@ -4829,6 +5117,8 @@
       "maxClockGHz": 5.7,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 120,
+      "maxPowerW": 162,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 2990,
         "gb6_multi": 19960,
@@ -4861,6 +5151,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 120,
+      "maxPowerW": 162,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 2634,
         "gb6_multi": 14288,
@@ -4893,6 +5185,8 @@
       "maxClockGHz": 5.4,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 65,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3320,
         "gb6_multi": 15378,
@@ -4924,6 +5218,8 @@
       "maxClockGHz": 5.5,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 65,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3373,
         "gb6_multi": 16817,
@@ -4955,6 +5251,8 @@
       "maxClockGHz": 5.7,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 170,
+      "maxPowerW": 250,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 3408,
         "gb6_multi": 21383,
@@ -4986,6 +5284,8 @@
       "maxClockGHz": 5.2,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 120,
+      "maxPowerW": 162,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 3285,
         "gb6_multi": 18109,
@@ -5017,6 +5317,8 @@
       "maxClockGHz": 5.7,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 170,
+      "maxPowerW": 200,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 3434,
         "gb6_multi": 22405,
@@ -5047,7 +5349,9 @@
       },
       "maxClockGHz": 5.6,
       "gpu": "Radeon Graphics (2 CU)",
-      "tdpW": 170,
+      "tdpW": 120,
+      "maxPowerW": 162,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 3470,
         "gb6_multi": 18239,
@@ -5059,7 +5363,7 @@
       "sources": [
         "https://www.notebookcheck.net/AMD-Ryzen-7-9850X3D-Processor-Benchmarks-and-Specs.1429133.0.html"
       ],
-      "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) CB2024 = Notebookcheck median (n=1/1) GB6 based on a single Notebookcheck sample. TDP 170 W as listed by Notebookcheck (unverified vs AMD spec). iGPU benchmarks omitted for desktop Granite Ridge (Notebookcheck 610M page is laptop-dominated)."
+      "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) CB2024 = Notebookcheck median (n=1/1) GB6 based on a single Notebookcheck sample. TDP 120 W per Notebookcheck article text (its spec table says 170 W). iGPU benchmarks omitted for desktop Granite Ridge (Notebookcheck 610M page is laptop-dominated)."
     },
     {
       "id": "qualcomm-snapdragon-8cx-gen-3",
@@ -5079,6 +5383,8 @@
       "maxClockGHz": 2.995,
       "gpu": "Adreno 690",
       "tdpW": null,
+      "maxPowerW": 9,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 1592,
         "gb6_multi": 6248,
@@ -5112,6 +5418,8 @@
       "maxClockGHz": 2.98,
       "gpu": "Adreno X1-45",
       "tdpW": null,
+      "maxPowerW": 65,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2124,
         "gb6_multi": 10643,
@@ -5145,6 +5453,8 @@
       "maxClockGHz": 3.4,
       "gpu": "Adreno X1-45",
       "tdpW": null,
+      "maxPowerW": 45,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2404,
         "gb6_multi": 11392,
@@ -5178,6 +5488,8 @@
       "maxClockGHz": 3.4,
       "gpu": "Adreno X1-85",
       "tdpW": null,
+      "maxPowerW": 35,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2445,
         "gb6_multi": 13278,
@@ -5211,6 +5523,8 @@
       "maxClockGHz": 3.4,
       "gpu": "Adreno X1-85",
       "tdpW": null,
+      "maxPowerW": 45,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2455,
         "gb6_multi": 14256,
@@ -5244,6 +5558,8 @@
       "maxClockGHz": 4.0,
       "gpu": "Adreno X1-85",
       "tdpW": null,
+      "maxPowerW": 50,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2809,
         "gb6_multi": 14312,
@@ -5277,6 +5593,8 @@
       "maxClockGHz": 4.2,
       "gpu": "Adreno X1-85",
       "tdpW": null,
+      "maxPowerW": 80,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2892,
         "gb6_multi": 15412,
@@ -5310,6 +5628,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Adreno X2-90",
       "tdpW": null,
+      "maxPowerW": 82,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 4062,
         "gb6_multi": 23166,
@@ -5343,6 +5663,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Adreno X2-90",
       "tdpW": null,
+      "maxPowerW": 94,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3826,
         "gb6_multi": 23204,
@@ -5376,6 +5698,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Adreno X2-90",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 4038,
         "gb6_multi": 20546,
@@ -5409,6 +5733,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Adreno X2-90",
       "tdpW": null,
+      "maxPowerW": 77,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3808,
         "gb6_multi": 18907,
@@ -5442,6 +5768,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Adreno X2-85",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3836,
         "gb6_multi": 16117,
@@ -5475,6 +5803,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Adreno X2-85",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3787,
         "gb6_multi": 16111,
@@ -5508,6 +5838,8 @@
       "maxClockGHz": 4.0,
       "gpu": "Adreno X2-85",
       "tdpW": null,
+      "maxPowerW": 51,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3287,
         "gb6_multi": 15102,
@@ -5541,6 +5873,8 @@
       "maxClockGHz": 4.04,
       "gpu": "Adreno X2-45",
       "tdpW": null,
+      "maxPowerW": 28,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3072,
         "gb6_multi": 13600,
@@ -5574,6 +5908,8 @@
       "maxClockGHz": 4.0,
       "gpu": "Adreno X2-45",
       "tdpW": null,
+      "maxPowerW": 30,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 3231,
         "gb6_multi": 12011,
@@ -5607,6 +5943,8 @@
       "maxClockGHz": 2.84,
       "gpu": "Adreno 660",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1480,
         "gb6_multi": 3595,
@@ -5640,6 +5978,8 @@
       "maxClockGHz": 2.995,
       "gpu": "Adreno 730",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1610,
         "gb6_multi": 3860,
@@ -5673,6 +6013,8 @@
       "maxClockGHz": 3.2,
       "gpu": "Adreno 730",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1741,
         "gb6_multi": 4584,
@@ -5706,6 +6048,8 @@
       "maxClockGHz": 3.2,
       "gpu": "Adreno 740",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2005,
         "gb6_multi": 5203,
@@ -5739,6 +6083,8 @@
       "maxClockGHz": 3.3,
       "gpu": "Adreno 750",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2199,
         "gb6_multi": 6749,
@@ -5772,6 +6118,8 @@
       "maxClockGHz": 4.32,
       "gpu": "Adreno 830",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3078,
         "gb6_multi": 9273,
@@ -5805,6 +6153,8 @@
       "maxClockGHz": 4.6,
       "gpu": "Adreno 840",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3631,
         "gb6_multi": 10949,
@@ -5838,6 +6188,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Adreno 850",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3999,
         "gb6_multi": 11409,
@@ -5871,6 +6223,8 @@
       "maxClockGHz": null,
       "gpu": "Adreno 845",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": null,
         "gb6_multi": null,
@@ -5903,6 +6257,8 @@
       "maxClockGHz": 3.8,
       "gpu": "Adreno 829",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2886,
         "gb6_multi": 9550,
@@ -5936,6 +6292,8 @@
       "maxClockGHz": 2.91,
       "gpu": "Adreno 725",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1687,
         "gb6_multi": 4378,
@@ -5969,6 +6327,8 @@
       "maxClockGHz": 2.8,
       "gpu": "Adreno 732",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1869,
         "gb6_multi": 5067,
@@ -6002,6 +6362,8 @@
       "maxClockGHz": 3.0,
       "gpu": "Adreno 735",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1930,
         "gb6_multi": 4879,
@@ -6035,6 +6397,8 @@
       "maxClockGHz": 3.2,
       "gpu": "Adreno 825",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2132,
         "gb6_multi": 6812,
@@ -6068,6 +6432,8 @@
       "maxClockGHz": 3.0,
       "gpu": "Mali-G77 MC9",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1111,
         "gb6_multi": 2872,
@@ -6101,6 +6467,8 @@
       "maxClockGHz": 2.85,
       "gpu": "Mali-G610 MC6",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1279,
         "gb6_multi": 4099,
@@ -6134,6 +6502,8 @@
       "maxClockGHz": 3.05,
       "gpu": "Mali-G710 MC10",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1608,
         "gb6_multi": 4482,
@@ -6167,6 +6537,8 @@
       "maxClockGHz": 3.05,
       "gpu": "Immortalis-G715 MC11",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1715,
         "gb6_multi": 4593,
@@ -6200,6 +6572,8 @@
       "maxClockGHz": 3.25,
       "gpu": "Immortalis-G720 MC12",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2207,
         "gb6_multi": 7408,
@@ -6233,6 +6607,8 @@
       "maxClockGHz": 3.62,
       "gpu": "Immortalis-G925 MC12",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2597,
         "gb6_multi": 8109,
@@ -6266,6 +6642,8 @@
       "maxClockGHz": 4.21,
       "gpu": "Mali-G1-Ultra MC12",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3397,
         "gb6_multi": 10187,
@@ -6299,6 +6677,8 @@
       "maxClockGHz": 4.55,
       "gpu": "Mali G2-Ultra NX MP12",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3469,
         "gb6_multi": 10429,
@@ -6332,6 +6712,8 @@
       "maxClockGHz": 2.9,
       "gpu": "Mali-G78 MP14",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1480,
         "gb6_multi": 3846,
@@ -6365,6 +6747,8 @@
       "maxClockGHz": 2.8,
       "gpu": "Xclipse 920",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1601,
         "gb6_multi": 3938,
@@ -6398,6 +6782,8 @@
       "maxClockGHz": 3.2,
       "gpu": "Xclipse 940",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2066,
         "gb6_multi": 6534,
@@ -6431,6 +6817,8 @@
       "maxClockGHz": 3.3,
       "gpu": "Xclipse 950",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2364,
         "gb6_multi": 8063,
@@ -6464,6 +6852,8 @@
       "maxClockGHz": 3.8,
       "gpu": "Xclipse 960",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 3076,
         "gb6_multi": 10487,
@@ -6497,6 +6887,8 @@
       "maxClockGHz": 2.8,
       "gpu": "Mali-G78 MP20",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1491,
         "gb6_multi": 3667,
@@ -6530,6 +6922,8 @@
       "maxClockGHz": 2.85,
       "gpu": "Mali-G710 MP7",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1450,
         "gb6_multi": 3600,
@@ -6563,6 +6957,8 @@
       "maxClockGHz": 2.91,
       "gpu": "Mali-G715 MP7",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1676,
         "gb6_multi": 4317,
@@ -6596,6 +6992,8 @@
       "maxClockGHz": 3.1,
       "gpu": "Mali-G715 MP7",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 1874,
         "gb6_multi": 4519,
@@ -6629,6 +7027,8 @@
       "maxClockGHz": 3.78,
       "gpu": "PowerVR DXT-48-1536",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2308,
         "gb6_multi": 6108,
@@ -6662,6 +7062,8 @@
       "maxClockGHz": 4.11,
       "gpu": "PowerVR CXTP-48-1536",
       "tdpW": null,
+      "maxPowerW": null,
+      "maxPowerKind": null,
       "bench": {
         "gb6_single": 2704,
         "gb6_multi": 7256,

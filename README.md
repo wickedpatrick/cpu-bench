@@ -11,12 +11,17 @@ python3 -m http.server 8000
 # http://localhost:8000
 ```
 
+## Deploy
+
+`./deploy.sh` waliduje dane i wrzuca stronę na https://labs.muutex.com/cpu-bench/
+
 ## Struktura
 
 ```
 index.html        szkielet strony
 css/style.css     wygląd (jasny/ciemny motyw wg systemu)
 js/app.js         wczytuje dane, filtry, sortowanie, tabela
+js/power.js       moc maksymalna i poziomy „syczenia”
 js/compare.js     porównanie 2–4 procesorów i rekomendacja
 data/cpus.json    definicje marek, segmentów, metryk i procesorów
 scripts/validate.py  sprawdza poprawność data/cpus.json
@@ -46,11 +51,17 @@ scripts/validate.py  sprawdza poprawność data/cpus.json
   "maxClockGHz": 4.4,
   "gpu": "10-core GPU",
   "tdpW": null,
+  "maxPowerW": 24,
+  "maxPowerKind": "device",
   "bench": { "gb6_single": 0, "gb6_multi": 0, "cb2024_single": null, "cb2024_multi": null, "gpu_wlx": null, "gpu_gb6": null },
   "sources": ["https://..."],
   "notes": ""
 }
 ```
+
+`tdpW` to moc bazowa, `maxPowerW` to moc maksymalna, a `maxPowerKind` mówi, skąd pochodzi:
+`turbo` (Intel PL2), `ppt` (limit gniazda AMD), `ctdp` (górny zakres TDP według źródła; chwilowy pobór bywa wyższy),
+`device` (najwyższa wartość z testowanych urządzeń, u Apple sama część CPU).
 
 Brakujący wynik to `null`. Każda liczba powinna mieć źródło w `sources`. Po zmianach uruchom:
 

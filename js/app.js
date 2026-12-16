@@ -2,6 +2,7 @@
 // Bez zależności. Stan filtrów trzymany w URL hash, żeby dało się podlinkować widok.
 
 import { renderCompare, MAX_COMPARE } from './compare.js';
+import { powerBadge, powerText } from './power.js';
 
 const $ = (sel, el = document) => el.querySelector(sel);
 
@@ -28,6 +29,7 @@ const COLUMNS = [
   { key: 'released', label: 'Premiera', type: 'text' },
   { key: 'cores', label: 'Rdzenie', type: 'num', num: true },
   { key: 'metric', label: '', type: 'num', num: true },
+  { key: 'power', label: 'Moc maks.', type: 'num', num: true },
   { key: 'gb6_single', label: 'GB6 SC', type: 'num', num: true },
   { key: 'gb6_multi', label: 'GB6 MC', type: 'num', num: true },
   { key: 'cb2024_multi', label: 'CB24 MC', type: 'num', num: true },
@@ -50,6 +52,7 @@ function value(cpu, key) {
     case 'segment': return cpu.segment;
     case 'released': return cpu.released ?? '';
     case 'cores': return cpu.cores?.total ?? null;
+    case 'power': return cpu.maxPowerW ?? null;
     case 'metric': return cpu.bench?.[state.metric] ?? null;
     default: return cpu.bench?.[key] ?? null;
   }
@@ -265,6 +268,7 @@ function renderTable(rows) {
       segment: `<td><span class="seg">${esc(segmentDef(c.segment)?.label ?? c.segment)}</span></td>`,
       released: `<td class="muted">${esc(c.released ?? '—')}</td>`,
       cores: `<td class="num muted">${cores}</td>`,
+      power: `<td class="num">${powerBadge(c)}</td>`,
       metric: `<td class="bar-cell">${
         v == null
           ? '<span class="na">brak danych</span>'
@@ -310,7 +314,8 @@ function detailRow(c) {
       <div><dt>Proces</dt><dd>${esc(c.process ?? '—')}</dd></div>
       <div><dt>Rdzenie</dt><dd>${cores}</dd></div>
       <div><dt>Maks. zegar</dt><dd>${c.maxClockGHz ? `${c.maxClockGHz} GHz` : '—'}</dd></div>
-      <div><dt>TDP</dt><dd>${c.tdpW ? `${c.tdpW} W` : '—'}</dd></div>
+      <div><dt>Moc bazowa (TDP)</dt><dd>${c.tdpW ? `${c.tdpW} W` : '—'}</dd></div>
+      <div><dt>Moc maksymalna</dt><dd>${powerText(c)}</dd></div>
       <div><dt>GPU</dt><dd>${esc(c.gpu ?? '—')}</dd></div>
       ${benches}
     </dl>

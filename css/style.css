@@ -146,12 +146,12 @@ th.active { color: var(--text); }
 tbody tr { cursor: pointer; }
 tbody tr.main:hover { background: color-mix(in srgb, var(--accent) 6%, transparent); }
 td.rank { color: var(--muted); width: 36px; }
-td.name { font-weight: 600; }
+td.name { font-weight: 600; white-space: normal; min-width: 210px; }
 td.name .brand-dot { display: inline-block; width: 9px; height: 9px; border-radius: 0; margin-right: 8px; vertical-align: 1px; }
 td.muted { color: var(--muted); }
 .seg { font-size: 12px; padding: 2px 8px; border-radius: var(--radius); background: var(--bg-2); border: 1px solid var(--line); color: var(--muted); }
 
-td.bar-cell { min-width: 220px; width: 30%; }
+td.bar-cell { min-width: 180px; width: 22%; }
 .bar { display: flex; align-items: center; gap: 10px; }
 .bar .track { flex: 1; height: 8px; border-radius: var(--radius); background: var(--bg-2); overflow: hidden; }
 .bar .fill { height: 100%; border-radius: var(--radius); }
@@ -250,3 +250,11 @@ body.cmp-visible .cmp-bar { opacity: 0; pointer-events: none; transform: transla
 .theme-switch button[aria-pressed="true"] { background: var(--accent); color: #fff; }
 .theme-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 @media (max-width: 640px) { .theme-switch { position: static; width: fit-content; margin-bottom: 16px; } }
+
+/* Moc maksymalna */
+.power { --h: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.power .heat { display: inline-block; min-width: 58px; margin-left: 6px; padding: 1px 6px; font-size: 12px; text-align: center; color: var(--text); border: 1px solid var(--h); background: color-mix(in srgb, var(--h) 18%, transparent); }
+.power-cool { --h: #3b82f6; }
+.power-warm { --h: #eab308; }
+.power-hot { --h: #f97316; }
+.power-sizzle { --h: #ef4444; }
