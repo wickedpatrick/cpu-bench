@@ -258,3 +258,6 @@ body.cmp-visible .cmp-bar { opacity: 0; pointer-events: none; transform: transla
 .power-warm { --h: #eab308; }
 .power-hot { --h: #f97316; }
 .power-sizzle { --h: #ef4444; }
+
+/* Urządzenia pasujące do wyszukiwania */
+td.name .dev { margin: 2px 0 0 17px; font-size: 12px; font-weight: 400; color: var(--muted); }

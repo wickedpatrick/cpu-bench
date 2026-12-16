@@ -104,16 +104,26 @@ function writeHash() {
 }
 
 // ---------- Filtering & sorting ----------
+const terms = () => state.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+const haystack = (c) => `${c.name} ${c.vendor} ${c.family} ${c.gpu ?? ''}`.toLowerCase();
+const matches = (hay, ts) => ts.every((t) => hay.includes(t));
+
+// Urządzenia, dzięki którym procesor pasuje do zapytania (puste, gdy pasuje sama nazwa).
+// Wszystkie słowa muszą pasować do jednego urządzenia, żeby „ipad pro” nie łapało „iPad Air” + „MacBook Pro”.
+function matchedDevices(c) {
+  const ts = terms();
+  const hay = haystack(c);
+  if (!ts.length || matches(hay, ts)) return [];
+  return (c.devices ?? []).filter((d) => matches(`${hay} ${d.toLowerCase()}`, ts));
+}
+
 function filtered() {
-  const q = state.query.trim().toLowerCase();
+  const ts = terms();
   return state.data.cpus.filter((c) => {
     if (!state.brands.has(c.brand)) return false;
     if (!state.segments.has(c.segment)) return false;
     if (!state.showMissing && c.bench?.[state.metric] == null) return false;
-    if (q) {
-      const hay = `${c.name} ${c.vendor} ${c.family} ${c.gpu ?? ''}`.toLowerCase();
-      if (!q.split(/\s+/).every((t) => hay.includes(t))) return false;
-    }
+    if (ts.length && !matches(haystack(c), ts) && !matchedDevices(c).length) return false;
     return true;
   });
 }
@@ -259,12 +269,13 @@ function renderTable(rows) {
     const cores = c.cores
       ? `${c.cores.total}${c.cores.threads && c.cores.threads !== c.cores.total ? ` / ${c.cores.threads}T` : ''}`
       : '—';
+    const devices = matchedDevices(c).join(', ');
     const picked = state.compare.includes(c.id);
     const full = state.compare.length >= MAX_COMPARE;
     const cells = {
       pick: `<td class="pick"><input type="checkbox" aria-label="Porównaj ${esc(c.name)}" ${picked ? 'checked' : ''} ${!picked && full ? 'disabled title="Maksymalnie 4 procesory"' : ''}></td>`,
       rank: `<td class="rank">${v == null ? '' : i + 1}</td>`,
-      name: `<td class="name"><span class="brand-dot" style="background:${color}"></span>${esc(c.name)}</td>`,
+      name: `<td class="name"><span class="brand-dot" style="background:${color}"></span>${esc(c.name)}${devices ? `<div class="dev">${esc(devices)}</div>` : ''}</td>`,
       segment: `<td><span class="seg">${esc(segmentDef(c.segment)?.label ?? c.segment)}</span></td>`,
       released: `<td class="muted">${esc(c.released ?? '—')}</td>`,
       cores: `<td class="num muted">${cores}</td>`,
@@ -317,6 +328,7 @@ function detailRow(c) {
       <div><dt>Moc bazowa (TDP)</dt><dd>${c.tdpW ? `${c.tdpW} W` : '—'}</dd></div>
       <div><dt>Moc maksymalna</dt><dd>${powerText(c)}</dd></div>
       <div><dt>GPU</dt><dd>${esc(c.gpu ?? '—')}</dd></div>
+      ${c.devices ? `<div><dt>Urządzenia</dt><dd>${esc(c.devices.join(', '))}</dd></div>` : ''}
       ${benches}
     </dl>
     ${c.notes ? `<div class="notes">${esc(c.notes)}</div>` : ''}

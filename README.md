@@ -63,6 +63,8 @@ scripts/validate.py  sprawdza poprawność data/cpus.json
 `turbo` (Intel PL2), `ppt` (limit gniazda AMD), `ctdp` (górny zakres TDP według źródła; chwilowy pobór bywa wyższy),
 `device` (najwyższa wartość z testowanych urządzeń, u Apple sama część CPU).
 
+`devices` (opcjonalne, na razie tylko Apple) to lista urządzeń z danym chipem; szuka po niej wyszukiwarka.
+
 Brakujący wynik to `null`. Każda liczba powinna mieć źródło w `sources`. Po zmianach uruchom:
 
 ```sh

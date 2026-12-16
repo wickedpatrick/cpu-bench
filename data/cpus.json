@@ -148,6 +148,15 @@
       },
       "maxClockGHz": 3.2,
       "gpu": "7-core / 8-core GPU",
+      "devices": [
+        "MacBook Air 13 (2020)",
+        "MacBook Pro 13 (2020)",
+        "Mac mini (2020)",
+        "iMac 24 (2021)",
+        "iPad Pro 11 (2021)",
+        "iPad Pro 12.9 (2021)",
+        "iPad Air 5 (2022)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -182,6 +191,10 @@
       },
       "maxClockGHz": 3.2,
       "gpu": "14-core / 16-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2021)",
+        "MacBook Pro 16 (2021)"
+      ],
       "tdpW": null,
       "maxPowerW": 33.6,
       "maxPowerKind": "device",
@@ -216,6 +229,11 @@
       },
       "maxClockGHz": 3.2,
       "gpu": "24-core / 32-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2021)",
+        "MacBook Pro 16 (2021)",
+        "Mac Studio (2022)"
+      ],
       "tdpW": null,
       "maxPowerW": 30,
       "maxPowerKind": "device",
@@ -250,6 +268,9 @@
       },
       "maxClockGHz": 3.2,
       "gpu": "48-core / 64-core GPU",
+      "devices": [
+        "Mac Studio (2022)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -283,6 +304,16 @@
       },
       "maxClockGHz": 3.5,
       "gpu": "8-core / 10-core GPU",
+      "devices": [
+        "MacBook Air 13 (2022)",
+        "MacBook Air 15 (2023)",
+        "MacBook Pro 13 (2022)",
+        "Mac mini (2023)",
+        "iPad Pro 11 (2022)",
+        "iPad Pro 12.9 (2022)",
+        "iPad Air 11 (2024)",
+        "iPad Air 13 (2024)"
+      ],
       "tdpW": null,
       "maxPowerW": 20,
       "maxPowerKind": "device",
@@ -317,6 +348,11 @@
       },
       "maxClockGHz": 3.5,
       "gpu": "16-core / 19-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2023)",
+        "MacBook Pro 16 (2023)",
+        "Mac mini (2023)"
+      ],
       "tdpW": null,
       "maxPowerW": 34,
       "maxPowerKind": "device",
@@ -351,6 +387,11 @@
       },
       "maxClockGHz": 3.7,
       "gpu": "30-core / 38-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2023)",
+        "MacBook Pro 16 (2023)",
+        "Mac Studio (2023)"
+      ],
       "tdpW": null,
       "maxPowerW": 36,
       "maxPowerKind": "device",
@@ -385,6 +426,10 @@
       },
       "maxClockGHz": 3.5,
       "gpu": "60-core / 76-core GPU",
+      "devices": [
+        "Mac Studio (2023)",
+        "Mac Pro (2023)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -419,6 +464,14 @@
       },
       "maxClockGHz": 4.05,
       "gpu": "8-core / 10-core GPU",
+      "devices": [
+        "MacBook Air 13 (2024)",
+        "MacBook Air 15 (2024)",
+        "MacBook Pro 14 (2023)",
+        "iMac 24 (2023)",
+        "iPad Air 11 (2025)",
+        "iPad Air 13 (2025)"
+      ],
       "tdpW": null,
       "maxPowerW": 21,
       "maxPowerKind": "device",
@@ -453,6 +506,10 @@
       },
       "maxClockGHz": 4.05,
       "gpu": "14-core / 18-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2023)",
+        "MacBook Pro 16 (2023)"
+      ],
       "tdpW": null,
       "maxPowerW": 27,
       "maxPowerKind": "device",
@@ -487,6 +544,10 @@
       },
       "maxClockGHz": 4.05,
       "gpu": "30-core / 40-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2023)",
+        "MacBook Pro 16 (2023)"
+      ],
       "tdpW": null,
       "maxPowerW": 56,
       "maxPowerKind": "device",
@@ -521,6 +582,9 @@
       },
       "maxClockGHz": 4.05,
       "gpu": "60-core / 80-core GPU",
+      "devices": [
+        "Mac Studio (2025)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -556,6 +620,15 @@
       },
       "maxClockGHz": 4.46,
       "gpu": "8-core / 10-core GPU",
+      "devices": [
+        "MacBook Air 13 (2025)",
+        "MacBook Air 15 (2025)",
+        "MacBook Pro 14 (2024)",
+        "Mac mini (2024)",
+        "iMac 24 (2024)",
+        "iPad Pro 11 (2024)",
+        "iPad Pro 13 (2024)"
+      ],
       "tdpW": null,
       "maxPowerW": 24,
       "maxPowerKind": "device",
@@ -590,6 +663,11 @@
       },
       "maxClockGHz": 4.51,
       "gpu": "16-core / 20-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2024)",
+        "MacBook Pro 16 (2024)",
+        "Mac mini (2024)"
+      ],
       "tdpW": null,
       "maxPowerW": 46,
       "maxPowerKind": "device",
@@ -624,6 +702,11 @@
       },
       "maxClockGHz": 4.51,
       "gpu": "32-core / 40-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2024)",
+        "MacBook Pro 16 (2024)",
+        "Mac Studio (2025)"
+      ],
       "tdpW": null,
       "maxPowerW": 57,
       "maxPowerKind": "device",
@@ -658,6 +741,13 @@
       },
       "maxClockGHz": 4.61,
       "gpu": "8-core / 10-core GPU",
+      "devices": [
+        "MacBook Air 13 (2026)",
+        "MacBook Air 15 (2026)",
+        "MacBook Pro 14 (2025)",
+        "iPad Pro 11 (2025)",
+        "iPad Pro 13 (2025)"
+      ],
       "tdpW": null,
       "maxPowerW": 30.5,
       "maxPowerKind": "device",
@@ -692,6 +782,10 @@
       },
       "maxClockGHz": 4.61,
       "gpu": "16-core / 20-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2026)",
+        "MacBook Pro 16 (2026)"
+      ],
       "tdpW": null,
       "maxPowerW": 75,
       "maxPowerKind": "device",
@@ -726,6 +820,10 @@
       },
       "maxClockGHz": 4.61,
       "gpu": "32-core / 40-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2026)",
+        "MacBook Pro 16 (2026)"
+      ],
       "tdpW": null,
       "maxPowerW": 78,
       "maxPowerKind": "device",
@@ -760,6 +858,9 @@
       },
       "maxClockGHz": 4.61,
       "gpu": "80-core GPU",
+      "devices": [
+        "Mac Studio (2026)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -794,6 +895,11 @@
       },
       "maxClockGHz": 4.79,
       "gpu": "12-core GPU",
+      "devices": [
+        "MacBook Pro 14 (2026)",
+        "Mac mini (2026)",
+        "iMac (2026)"
+      ],
       "tdpW": null,
       "maxPowerW": 30,
       "maxPowerKind": "device",
@@ -829,6 +935,14 @@
       },
       "maxClockGHz": 3.1,
       "gpu": "4-core GPU",
+      "devices": [
+        "iPhone 12",
+        "iPhone 12 mini",
+        "iPhone 12 Pro",
+        "iPhone 12 Pro Max",
+        "iPad Air 4 (2020)",
+        "iPad 10 (2022)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -863,6 +977,16 @@
       },
       "maxClockGHz": 3.23,
       "gpu": "4-core / 5-core GPU",
+      "devices": [
+        "iPhone 13",
+        "iPhone 13 mini",
+        "iPhone 13 Pro",
+        "iPhone 13 Pro Max",
+        "iPhone 14",
+        "iPhone 14 Plus",
+        "iPhone SE (2022)",
+        "iPad mini 6 (2021)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -897,6 +1021,13 @@
       },
       "maxClockGHz": 3.46,
       "gpu": "5-core GPU",
+      "devices": [
+        "iPhone 14 Pro",
+        "iPhone 14 Pro Max",
+        "iPhone 15",
+        "iPhone 15 Plus",
+        "iPad 11 (2025)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -931,6 +1062,11 @@
       },
       "maxClockGHz": 3.78,
       "gpu": "6-core GPU",
+      "devices": [
+        "iPhone 15 Pro",
+        "iPhone 15 Pro Max",
+        "iPad mini 7 (2024)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -965,6 +1101,11 @@
       },
       "maxClockGHz": 4.04,
       "gpu": "5-core GPU",
+      "devices": [
+        "iPhone 16",
+        "iPhone 16 Plus",
+        "iPhone 16e"
+      ],
       "tdpW": null,
       "maxPowerW": 9,
       "maxPowerKind": "ctdp",
@@ -999,6 +1140,11 @@
       },
       "maxClockGHz": 4.04,
       "gpu": "6-core GPU",
+      "devices": [
+        "iPhone 16 Pro",
+        "iPhone 16 Pro Max",
+        "MacBook Neo"
+      ],
       "tdpW": null,
       "maxPowerW": 10,
       "maxPowerKind": "ctdp",
@@ -1033,6 +1179,10 @@
       },
       "maxClockGHz": 4.26,
       "gpu": "5-core GPU",
+      "devices": [
+        "iPhone 17",
+        "iPhone 17e"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -1067,6 +1217,11 @@
       },
       "maxClockGHz": 4.26,
       "gpu": "5-core / 6-core GPU",
+      "devices": [
+        "iPhone 17 Pro",
+        "iPhone 17 Pro Max",
+        "iPhone Air"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
@@ -1101,6 +1256,12 @@
       },
       "maxClockGHz": 4.93,
       "gpu": "7-core GPU",
+      "devices": [
+        "iPhone 18 Pro",
+        "iPhone 18 Pro Max",
+        "iPhone Duo",
+        "iPad mini (2026)"
+      ],
       "tdpW": null,
       "maxPowerW": null,
       "maxPowerKind": null,
