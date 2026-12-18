@@ -13,7 +13,9 @@ const KINDS = {
   turbo: 'limit turbo (PL2)',
   ppt: 'limit gniazda (PPT)',
   ctdp: 'górny zakres TDP, chwilowo może być więcej',
-  device: 'najwyższa wartość z testowanych urządzeń',
+  device: 'limit mocy z testowanych urządzeń',
+  phone: 'pobór całego telefonu w Geekbenchu (najwyższy z testów)',
+  estimate: 'szacunek, szczegóły w notatce',
 };
 
 const level = (w) => LEVELS.find((l) => w <= l.max);

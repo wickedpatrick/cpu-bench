@@ -38,8 +38,12 @@
       </div>
       <div class="row">
         <div class="group">
-          <label class="label" for="metric">Metryka</label>
-          <select id="metric"></select>
+          <label class="label" for="cpuBench">Single i Multi</label>
+          <select id="cpuBench"></select>
+        </div>
+        <div class="group">
+          <label class="label" for="gpuBench">GPU</label>
+          <select id="gpuBench"></select>
         </div>
         <div class="group grow">
           <label class="label" for="search">Szukaj</label>
@@ -69,7 +73,7 @@
 
     <footer class="foot">
       <p>Wyniki to mediany z testów Notebookchecka (pojedyncze wyjątki opisane w notatkach). Link do źródła jest w szczegółach każdego procesora. Ten sam procesor potrafi wypaść różnie w zależności od laptopa, chłodzenia i limitów mocy.</p>
-      <p>Moc maks.: do 30 W chłodny, do 65 W ciepły, do 120 W grzeje, powyżej syczy. To limit producenta albo najwyższa wartość z testowanych urządzeń, więc między markami porównuj ją orientacyjnie. Skąd pochodzi liczba, widać w szczegółach procesora.</p>
+      <p>Kolumny Single, Multi i GPU pokazują benchmarki wybrane u góry (pełna nazwa po najechaniu na nagłówek); pasek jest w kolumnie, po której sortujesz. Moc maks.: do 30 W chłodny, do 65 W ciepły, do 120 W grzeje, powyżej syczy. To limit producenta, limit z testowanych urządzeń albo (w telefonach) pobór całego telefonu, więc między markami porównuj ją orientacyjnie. Skąd pochodzi liczba, widać w szczegółach procesora.</p>
       <p>Dane: <code>data/cpus.json</code></p>
     </footer>
   </main>

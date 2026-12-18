@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-18",
   "brands": [
     {
       "id": "apple",
@@ -158,8 +158,8 @@
         "iPad Air 5 (2022)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 15,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2363,
         "gb6_multi": 8622,
@@ -170,9 +170,10 @@
       },
       "sources": [
         "https://www.notebookcheck.net/Apple-M1-Processor-Benchmarks-and-Specs.503613.0.html",
-        "https://www.notebookcheck.net/Apple-M1-GPU-Benchmarks-and-Specs.503610.0.html"
+        "https://www.notebookcheck.net/Apple-M1-GPU-Benchmarks-and-Specs.503610.0.html",
+        "https://www.notebookcheck.net/Apple-MacBook-Pro-13-2020-Laptop-Review-The-entry-level-Pro-also-gets-the-M1-performance-boost.510883.0.html"
       ],
-      "notes": "Benchmarks from Notebookcheck's own test results (averages where several, else single result); GB6 values are Geekbench 6.x as listed. GB6 GPU (Metal) not listed for 8-core GPU on Notebookcheck (only Geekbench 7.1); GPU values for 8-core GPU."
+      "notes": "Benchmarks from Notebookcheck's own test results (averages where several, else single result); GB6 values are Geekbench 6.x as listed. GB6 GPU (Metal) not listed for 8-core GPU on Notebookcheck (only Geekbench 7.1); GPU values for 8-core GPU. Max power: CPU package power in Cinebench R23 multi on MacBook Pro 13 M1 (Notebookcheck)."
     },
     {
       "id": "apple-m1-pro",
@@ -272,8 +273,8 @@
         "Mac Studio (2022)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 60,
+      "maxPowerKind": "estimate",
       "bench": {
         "gb6_single": 2455,
         "gb6_multi": 19403,
@@ -285,7 +286,7 @@
       "sources": [
         "https://www.notebookcheck.net/Apple-M1-Ultra-Processor-Benchmarks-and-Specs.1457874.0.html"
       ],
-      "notes": "Benchmarks from Notebookcheck's own test results (averages where several, else single result); GB6 values are Geekbench 6.x as listed. No GPU benchmark data found."
+      "notes": "Benchmarks from Notebookcheck's own test results (averages where several, else single result); GB6 values are Geekbench 6.x as listed. No GPU benchmark data found. Max power is an estimate: Ultra = two Max dies, so 2 x M1 Max 30 W. Apple publishes only whole-system Mac Studio figures."
     },
     {
       "id": "apple-m2",
@@ -431,8 +432,8 @@
         "Mac Pro (2023)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 72,
+      "maxPowerKind": "estimate",
       "bench": {
         "gb6_single": 2741,
         "gb6_multi": 22660,
@@ -445,7 +446,7 @@
         "https://www.notebookcheck.net/Apple-M2-Ultra-Processor-Benchmarks-and-Specs.1429008.0.html",
         "https://macrumors.com/2025/03/07/m3-ultra-chip-gpu-benchmark"
       ],
-      "notes": "Benchmarks from Notebookcheck's own test results (averages where several, else single result); GB6 values are Geekbench 6.x as listed. GB6 Metal (76-core GPU) as quoted by MacRumors from Geekbench Browser."
+      "notes": "Benchmarks from Notebookcheck's own test results (averages where several, else single result); GB6 values are Geekbench 6.x as listed. GB6 Metal (76-core GPU) as quoted by MacRumors from Geekbench Browser. Max power is an estimate: Ultra = two Max dies, so 2 x M2 Max 36 W. Apple publishes only whole-system Mac Studio figures."
     },
     {
       "id": "apple-m3",
@@ -586,8 +587,8 @@
         "Mac Studio (2025)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 112,
+      "maxPowerKind": "estimate",
       "bench": {
         "gb6_single": 3349,
         "gb6_multi": 27929,
@@ -601,7 +602,7 @@
         "https://www.cultofmac.com/news/2025-mac-studio-reviews",
         "https://macrumors.com/2025/03/07/m3-ultra-chip-gpu-benchmark"
       ],
-      "notes": "No Notebookcheck page. GB6 CPU = single Tom's Hardware review run (GB 6.4), not a database average. CB2024 multi = Ars Technica figure via Cult of Mac (Tom's: 3000-3100). GB6 Metal = single early result per MacRumors (other results ~195k deemed inaccurate) - treat with caution."
+      "notes": "No Notebookcheck page. GB6 CPU = single Tom's Hardware review run (GB 6.4), not a database average. CB2024 multi = Ars Technica figure via Cult of Mac (Tom's: 3000-3100). GB6 Metal = single early result per MacRumors (other results ~195k deemed inaccurate) - treat with caution. Max power is an estimate: Ultra = two Max dies, so 2 x M3 Max 56 W. Apple publishes only whole-system Mac Studio figures."
     },
     {
       "id": "apple-m4",
@@ -862,8 +863,8 @@
         "Mac Studio (2026)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 156,
+      "maxPowerKind": "estimate",
       "bench": {
         "gb6_single": 4336,
         "gb6_multi": 38556,
@@ -876,7 +877,7 @@
         "https://www.notebookcheck.net/Apple-M5-Ultra-Processor-Benchmarks-and-Specs.1445843.0.html",
         "https://www.macrumors.com/2026/08/25/apple-unveils-new-mac-studio-m5-max-m5-ultra"
       ],
-      "notes": "Benchmarks from Notebookcheck's own test results (averages where several, else single result); GB6 values are Geekbench 6.x as listed. Mac Studio, announced 2026-08-25. 12 super + 24 performance cores; p counts both. Only Geekbench 7.1 GPU listed, no GB6 GPU. Few samples."
+      "notes": "Benchmarks from Notebookcheck's own test results (averages where several, else single result); GB6 values are Geekbench 6.x as listed. Mac Studio, announced 2026-08-25. 12 super + 24 performance cores; p counts both. Only Geekbench 7.1 GPU listed, no GB6 GPU. Few samples. Max power is an estimate: Ultra = two Max dies, so 2 x M5 Max 78 W. Apple publishes only whole-system Mac Studio figures."
     },
     {
       "id": "apple-m6",
@@ -944,8 +945,8 @@
         "iPad 10 (2022)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 7.3,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2171,
         "gb6_multi": 5064,
@@ -988,8 +989,8 @@
         "iPad mini 6 (2021)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 5.64,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2332,
         "gb6_multi": 5661,
@@ -1029,8 +1030,8 @@
         "iPad 11 (2025)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 6.25,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2574,
         "gb6_multi": 6448,
@@ -1068,8 +1069,8 @@
         "iPad mini 7 (2024)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 5.16,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2940,
         "gb6_multi": 7299,
@@ -1107,8 +1108,8 @@
         "iPhone 16e"
       ],
       "tdpW": null,
-      "maxPowerW": 9,
-      "maxPowerKind": "ctdp",
+      "maxPowerW": 4.91,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3288,
         "gb6_multi": 8023,
@@ -1146,8 +1147,8 @@
         "MacBook Neo"
       ],
       "tdpW": null,
-      "maxPowerW": 10,
-      "maxPowerKind": "ctdp",
+      "maxPowerW": 5.13,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3504,
         "gb6_multi": 8744,
@@ -1184,8 +1185,8 @@
         "iPhone 17e"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 5.55,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3671,
         "gb6_multi": 9310,
@@ -1223,8 +1224,8 @@
         "iPhone Air"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 4.59,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3840,
         "gb6_multi": 9932,
@@ -1263,8 +1264,8 @@
         "iPad mini (2026)"
       ],
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 6.3,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 4729,
         "gb6_multi": 12715,
@@ -1297,8 +1298,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 28,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 64,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2078,
         "gb6_multi": 6218,
@@ -1312,7 +1313,7 @@
         "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?search=Intel&deskornote=4&archive=1&cinebench_2024_single=1&cinebench_2024_multi=1&geekbench6_2_single=1&geekbench6_2_multi=1",
         "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-96EUs-GPU-Benchmarks-and-Specs.462145.0.html"
       ],
-      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=1, gb_m=1; iGPU scores are Notebookcheck medians for the iGPU model (Intel Iris Xe Graphics G7 96EUs), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU; WLE = 3DMark Wild Life Extreme Unlimited; Released Sep 2020 (slightly before Nov 2020 scope, included as requested)"
+      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=1, gb_m=1; iGPU scores are Notebookcheck medians for the iGPU model (Intel Iris Xe Graphics G7 96EUs), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU; WLE = 3DMark Wild Life Extreme Unlimited; Released Sep 2020 (slightly before Nov 2020 scope, included as requested) Max power: most common PL2 among Notebookcheck-tested laptops (64 W)."
     },
     {
       "id": "intel-core-i5-1135g7",
@@ -1332,8 +1333,8 @@
       "maxClockGHz": 4.2,
       "gpu": "Iris Xe (80 EU)",
       "tdpW": 28,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 64,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 1853,
         "gb6_multi": 5921,
@@ -1347,7 +1348,7 @@
         "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?search=Intel&deskornote=4&archive=1&cinebench_2024_single=1&cinebench_2024_multi=1&geekbench6_2_single=1&geekbench6_2_multi=1",
         "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-80EUs-GPU-Benchmarks-and-Specs.466209.0.html"
       ],
-      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=1, gb_m=1; iGPU scores are Notebookcheck medians for the iGPU model (Intel Iris Xe Graphics G7 80EUs), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU; WLE = 3DMark Wild Life Extreme Unlimited; Released Sep 2020 (slightly before Nov 2020 scope)"
+      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=1, gb_m=1; iGPU scores are Notebookcheck medians for the iGPU model (Intel Iris Xe Graphics G7 80EUs), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU; WLE = 3DMark Wild Life Extreme Unlimited; Released Sep 2020 (slightly before Nov 2020 scope) Max power: most common PL2 among Notebookcheck-tested laptops (64 W)."
     },
     {
       "id": "intel-core-i7-1185g7",
@@ -1367,8 +1368,8 @@
       "maxClockGHz": 4.8,
       "gpu": "Iris Xe (96 EU)",
       "tdpW": 28,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 64,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2142,
         "gb6_multi": 6624,
@@ -1382,7 +1383,7 @@
         "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?search=Intel&deskornote=4&archive=1&cinebench_2024_single=1&cinebench_2024_multi=1&geekbench6_2_single=1&geekbench6_2_multi=1",
         "https://www.notebookcheck.net/Intel-Tiger-Lake-U-Xe-Graphics-G7-96EUs-GPU-Benchmarks-and-Specs.462145.0.html"
       ],
-      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=1, gb_m=1; iGPU scores are Notebookcheck medians for the iGPU model (Intel Iris Xe Graphics G7 96EUs), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU; WLE = 3DMark Wild Life Extreme Unlimited; Released Sep 2020 (slightly before Nov 2020 scope)"
+      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=1, gb_m=1; iGPU scores are Notebookcheck medians for the iGPU model (Intel Iris Xe Graphics G7 96EUs), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU; WLE = 3DMark Wild Life Extreme Unlimited; Released Sep 2020 (slightly before Nov 2020 scope) Max power: most common PL2 among Notebookcheck-tested laptops (64 W)."
     },
     {
       "id": "intel-core-i5-11400h",
@@ -1402,8 +1403,8 @@
       "maxClockGHz": 4.5,
       "gpu": "UHD Graphics (16 EU)",
       "tdpW": 45,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 109,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2090,
         "gb6_multi": 6317,
@@ -1417,7 +1418,7 @@
         "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?search=Intel&deskornote=4&archive=1&cinebench_2024_single=1&cinebench_2024_multi=1&geekbench6_2_single=1&geekbench6_2_multi=1",
         "https://www.notebookcheck.net/Intel-UHD-Graphics-Xe-16EUs-GPU-Benchmarks-and-Specs.559668.0.html"
       ],
-      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=1, gb_m=1, cb_s=1, cb_m=1; iGPU scores are Notebookcheck medians for the iGPU model (Intel UHD Graphics Xe 16EUs), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU"
+      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=1, gb_m=1, cb_s=1, cb_m=1; iGPU scores are Notebookcheck medians for the iGPU model (Intel UHD Graphics Xe 16EUs), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU Max power: most common PL2 among Notebookcheck-tested laptops."
     },
     {
       "id": "intel-core-i7-11800h",
@@ -1437,8 +1438,8 @@
       "maxClockGHz": 4.6,
       "gpu": "UHD Graphics (32 EU)",
       "tdpW": 45,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 135,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2192,
         "gb6_multi": 9254,
@@ -1452,7 +1453,7 @@
         "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?search=Intel&deskornote=4&archive=1&cinebench_2024_single=1&cinebench_2024_multi=1&geekbench6_2_single=1&geekbench6_2_multi=1",
         "https://www.notebookcheck.net/Intel-UHD-Graphics-Xe-32EUs-GPU-Tiger-Lake-H-Benchmarks-and-Specs.527298.0.html"
       ],
-      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=2, gb_m=2, cb_s=2, cb_m=2; iGPU scores are Notebookcheck medians for the iGPU model (Intel UHD Graphics Xe 32EUs (Tiger Lake-H)), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU"
+      "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=2, gb_m=2, cb_s=2, cb_m=2; iGPU scores are Notebookcheck medians for the iGPU model (Intel UHD Graphics Xe 32EUs (Tiger Lake-H)), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU Max power: most common PL2 among Notebookcheck-tested laptops."
     },
     {
       "id": "intel-core-i9-11980hk",
@@ -1472,8 +1473,8 @@
       "maxClockGHz": 5.0,
       "gpu": "UHD Graphics (32 EU)",
       "tdpW": 55,
-      "maxPowerW": 65,
-      "maxPowerKind": "ctdp",
+      "maxPowerW": 110,
+      "maxPowerKind": "turbo",
       "bench": {
         "gb6_single": 2250,
         "gb6_multi": 9970,
@@ -1485,7 +1486,8 @@
       "sources": [
         "https://www.notebookcheck.net/Intel-Core-i9-11980HK-Processor-Benchmarks-and-Specs.525584.0.html",
         "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html?search=Intel&deskornote=4&archive=1&cinebench_2024_single=1&cinebench_2024_multi=1&geekbench6_2_single=1&geekbench6_2_multi=1",
-        "https://www.notebookcheck.net/Intel-UHD-Graphics-Xe-32EUs-GPU-Tiger-Lake-H-Benchmarks-and-Specs.527298.0.html"
+        "https://www.notebookcheck.net/Intel-UHD-Graphics-Xe-32EUs-GPU-Tiger-Lake-H-Benchmarks-and-Specs.527298.0.html",
+        "https://www.tomshardware.com/news/intel-launches-eight-core-tiger-lake-h-processors-more-power-lower-clocks"
       ],
       "notes": "CPU scores: Notebookcheck medians (GB6 = Geekbench 6.x); samples n: gb_s=1, gb_m=1, cb_s=1, cb_m=1; iGPU scores are Notebookcheck medians for the iGPU model (Intel UHD Graphics Xe 32EUs (Tiger Lake-H)), GB6 GPU = OpenCL; pooled across all CPUs with that iGPU"
     },
@@ -4091,8 +4093,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Radeon 680M (12 CU)",
       "tdpW": 45,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 65,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2056,
         "gb6_multi": 9584,
@@ -4105,7 +4107,7 @@
         "https://www.notebookcheck.net/AMD-Ryzen-7-6800H-Processor-Benchmarks-and-Specs.589871.0.html",
         "https://www.notebookcheck.net/AMD-Radeon-680M-GPU-Benchmarks-and-Specs.589860.0.html"
       ],
-      "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=2/2) CB2024 = Notebookcheck median (n=1/1) iGPU scores are Notebookcheck Radeon 680M GPU-page averages across all devices (WLX = Wild Life Extreme Unlimited n=7; GB6 GPU = OpenCL, GB 6.7.1, n=15), not specific to this CPU."
+      "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=2/2) CB2024 = Notebookcheck median (n=1/1) iGPU scores are Notebookcheck Radeon 680M GPU-page averages across all devices (WLX = Wild Life Extreme Unlimited n=7; GB6 GPU = OpenCL, GB 6.7.1, n=15), not specific to this CPU. Max power: most common power limit among Notebookcheck-tested laptops."
     },
     {
       "id": "amd-ryzen-9-6900hx",
@@ -4125,8 +4127,8 @@
       "maxClockGHz": 4.9,
       "gpu": "Radeon 680M (12 CU)",
       "tdpW": 45,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 90,
+      "maxPowerKind": "device",
       "bench": {
         "gb6_single": 2148,
         "gb6_multi": 10340,
@@ -4139,7 +4141,7 @@
         "https://www.notebookcheck.net/AMD-Ryzen-9-6900HX-Processor-Benchmarks-and-Specs.589858.0.html",
         "https://www.notebookcheck.net/AMD-Radeon-680M-GPU-Benchmarks-and-Specs.589860.0.html"
       ],
-      "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) CB2024 = Notebookcheck median (n=2/2) GB6 based on a single Notebookcheck sample. iGPU scores are Notebookcheck Radeon 680M GPU-page averages across all devices (WLX = Wild Life Extreme Unlimited n=7; GB6 GPU = OpenCL, GB 6.7.1, n=15), not specific to this CPU."
+      "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) CB2024 = Notebookcheck median (n=2/2) GB6 based on a single Notebookcheck sample. iGPU scores are Notebookcheck Radeon 680M GPU-page averages across all devices (WLX = Wild Life Extreme Unlimited n=7; GB6 GPU = OpenCL, GB 6.7.1, n=15), not specific to this CPU. Max power: most common power limit among Notebookcheck-tested laptops."
     },
     {
       "id": "amd-ryzen-5-7640u",
@@ -4635,8 +4637,8 @@
       "maxClockGHz": 4.5,
       "gpu": "Radeon 820M (2 CU)",
       "tdpW": 28,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 28,
+      "maxPowerKind": "ctdp",
       "bench": {
         "gb6_single": 2507,
         "gb6_multi": 7758,
@@ -4647,7 +4649,8 @@
       },
       "sources": [
         "https://www.notebookcheck.net/AMD-Ryzen-AI-5-330-Processor-Benchmarks-and-Specs.1049553.0.html",
-        "https://www.notebookcheck.net/AMD-Radeon-820M-Benchmarks-and-Specs.1059782.0.html"
+        "https://www.notebookcheck.net/AMD-Radeon-820M-Benchmarks-and-Specs.1059782.0.html",
+        "https://www.amd.com/en/products/processors/laptop/ryzen/ai-300-series/amd-ryzen-ai-5-330.html"
       ],
       "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=4/4) CB2024 = Notebookcheck median (n=1/1) iGPU scores are Notebookcheck Radeon 820M GPU-page averages across all devices (WLX = Wild Life Extreme Unlimited n=1; GB6 GPU = OpenCL, GB 6.7.1, n=3), not specific to this CPU."
     },
@@ -5111,8 +5114,8 @@
       "maxClockGHz": 4.6,
       "gpu": null,
       "tdpW": 65,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 88,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 2178,
         "gb6_multi": 9023,
@@ -5122,7 +5125,8 @@
         "gpu_gb6": null
       },
       "sources": [
-        "https://www.notebookcheck.net/AMD-Ryzen-5-5600X-Processor-Benchmarks-and-Specs.508454.0.html"
+        "https://www.notebookcheck.net/AMD-Ryzen-5-5600X-Processor-Benchmarks-and-Specs.508454.0.html",
+        "https://www.tomshardware.com/reviews/amd-ryzen-5-5600x-zen-3-review/3"
       ],
       "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) GB6 based on a single Notebookcheck sample."
     },
@@ -5144,8 +5148,8 @@
       "maxClockGHz": 4.9,
       "gpu": null,
       "tdpW": 105,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 142,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 2256,
         "gb6_multi": 13355,
@@ -5155,7 +5159,8 @@
         "gpu_gb6": null
       },
       "sources": [
-        "https://www.notebookcheck.net/AMD-Ryzen-9-5950X-Processor-Benchmarks-and-Specs.508463.0.html"
+        "https://www.notebookcheck.net/AMD-Ryzen-9-5950X-Processor-Benchmarks-and-Specs.508463.0.html",
+        "https://www.tomshardware.com/reviews/amd-ryzen-9-5950x-5900x-zen-3-review/4"
       ],
       "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) GB6 based on a single Notebookcheck sample."
     },
@@ -5177,8 +5182,8 @@
       "maxClockGHz": 4.5,
       "gpu": null,
       "tdpW": 105,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 142,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 2166,
         "gb6_multi": 12050,
@@ -5188,7 +5193,8 @@
         "gpu_gb6": null
       },
       "sources": [
-        "https://www.notebookcheck.net/AMD-Ryzen-7-5800X3D-Processor-Benchmarks-and-Specs.665984.0.html"
+        "https://www.notebookcheck.net/AMD-Ryzen-7-5800X3D-Processor-Benchmarks-and-Specs.665984.0.html",
+        "https://www.pcgameshardware.de/Ryzen-7-5800X3D-CPU-278064/Tests/Benchmark-Preis-Release-vs-12900KS-1392948/3/"
       ],
       "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) GB6 based on a single Notebookcheck sample."
     },
@@ -5210,8 +5216,8 @@
       "maxClockGHz": 5.3,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 105,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 142,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 3066,
         "gb6_multi": 13666,
@@ -5222,7 +5228,8 @@
       },
       "sources": [
         "https://www.notebookcheck.net/AMD-Ryzen-5-7600X-Processor-Benchmarks-and-Specs.666273.0.html",
-        "https://www.notebookcheck.net/AMD-Radeon-Graphics-Ryzen-7000-GPU-Benchmarks-and-Specs.658599.0.html"
+        "https://www.notebookcheck.net/AMD-Radeon-Graphics-Ryzen-7000-GPU-Benchmarks-and-Specs.658599.0.html",
+        "https://www.tomshardware.com/reviews/amd-ryzen-9-7950x-ryzen-5-7600x-cpu-review/4"
       ],
       "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) GB6 based on a single Notebookcheck sample. GB6 single-core from one sample is higher than the 7950X median; treat with caution. iGPU scores are Notebookcheck Radeon Graphics GPU-page averages across all devices (WLX = Wild Life Extreme Unlimited n=0; GB6 GPU = OpenCL, GB 6.7.1, n=1), not specific to this CPU."
     },
@@ -5346,8 +5353,8 @@
       "maxClockGHz": 5.4,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 65,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 88,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 3320,
         "gb6_multi": 15378,
@@ -5357,7 +5364,8 @@
         "gpu_gb6": null
       },
       "sources": [
-        "https://www.notebookcheck.net/AMD-Ryzen-5-9600X-Processor-Benchmarks-and-Specs.862077.0.html"
+        "https://www.notebookcheck.net/AMD-Ryzen-5-9600X-Processor-Benchmarks-and-Specs.862077.0.html",
+        "https://www.tomshardware.com/pc-components/cpus/amd-ryzen-5-9600x-cpu-review"
       ],
       "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) CB2024 = Notebookcheck median (n=2/2) GB6 based on a single Notebookcheck sample. iGPU benchmarks omitted for desktop Granite Ridge (Notebookcheck 610M page is laptop-dominated)."
     },
@@ -5379,8 +5387,8 @@
       "maxClockGHz": 5.5,
       "gpu": "Radeon Graphics (2 CU)",
       "tdpW": 65,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 88,
+      "maxPowerKind": "ppt",
       "bench": {
         "gb6_single": 3373,
         "gb6_multi": 16817,
@@ -5390,7 +5398,8 @@
         "gpu_gb6": null
       },
       "sources": [
-        "https://www.notebookcheck.net/AMD-Ryzen-7-9700X-Processor-Benchmarks-and-Specs.862076.0.html"
+        "https://www.notebookcheck.net/AMD-Ryzen-7-9700X-Processor-Benchmarks-and-Specs.862076.0.html",
+        "https://www.tomshardware.com/pc-components/cpus/amd-ryzen-5-9600x-cpu-review"
       ],
       "notes": "GB6 = Notebookcheck median of Geekbench 6.7.1 entries (n=1/1) CB2024 = Notebookcheck median (n=1/1) GB6 based on a single Notebookcheck sample. iGPU benchmarks omitted for desktop Granite Ridge (Notebookcheck 610M page is laptop-dominated)."
     },
@@ -5859,8 +5868,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Adreno X2-90",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 77,
+      "maxPowerKind": "estimate",
       "bench": {
         "gb6_single": 4038,
         "gb6_multi": 20546,
@@ -5874,7 +5883,7 @@
         "https://www.notebookcheck.net/Qualcomm-Adreno-X2-90-Benchmarks-and-Specs.1130809.0.html",
         "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html"
       ],
-      "notes": "GB6/CB2024 = Notebookcheck median (n~1)"
+      "notes": "GB6/CB2024 = Notebookcheck median (n~1) Max power is an estimate: same as X2 Elite X2E-88-100 measured by Notebookcheck (77 W). Qualcomm leaves power limits to laptop makers."
     },
     {
       "id": "qualcomm-snapdragon-x2-elite-x2e-88-100",
@@ -5929,8 +5938,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Adreno X2-85",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 77,
+      "maxPowerKind": "estimate",
       "bench": {
         "gb6_single": 3836,
         "gb6_multi": 16117,
@@ -5944,7 +5953,7 @@
         "https://www.notebookcheck.net/Qualcomm-Adreno-X2-85-Benchmarks-and-Specs.1138927.0.html",
         "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html"
       ],
-      "notes": "GB6/CB2024 = Notebookcheck median (n~3); CB2024 values (90/520) come from a single NBC test and look throttled/anomalous vs X2E-80-100 Cinebench 2024 usunięty: jedyny wynik (90/520) wyglądał na throttling."
+      "notes": "GB6/CB2024 = Notebookcheck median (n~3); CB2024 values (90/520) come from a single NBC test and look throttled/anomalous vs X2E-80-100 Cinebench 2024 usunięty: jedyny wynik (90/520) wyglądał na throttling. Max power is an estimate: same as X2 Elite X2E-88-100 measured by Notebookcheck (77 W). Qualcomm leaves power limits to laptop makers."
     },
     {
       "id": "qualcomm-snapdragon-x2-elite-x2e-80-100",
@@ -5964,8 +5973,8 @@
       "maxClockGHz": 4.7,
       "gpu": "Adreno X2-85",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 77,
+      "maxPowerKind": "estimate",
       "bench": {
         "gb6_single": 3787,
         "gb6_multi": 16111,
@@ -5979,7 +5988,7 @@
         "https://www.notebookcheck.net/Qualcomm-Adreno-X2-85-Benchmarks-and-Specs.1138927.0.html",
         "https://www.notebookcheck.net/Mobile-Processors-Benchmark-List.2436.0.html"
       ],
-      "notes": "GB6/CB2024 = Notebookcheck median (n~3)"
+      "notes": "GB6/CB2024 = Notebookcheck median (n~3) Max power is an estimate: same as X2 Elite X2E-88-100 measured by Notebookcheck (77 W). Qualcomm leaves power limits to laptop makers."
     },
     {
       "id": "qualcomm-snapdragon-x2-elite-x2e-78-100",
@@ -6104,8 +6113,8 @@
       "maxClockGHz": 2.84,
       "gpu": "Adreno 660",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 7.8,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1480,
         "gb6_multi": 3595,
@@ -6139,8 +6148,8 @@
       "maxClockGHz": 2.995,
       "gpu": "Adreno 730",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 9.1,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1610,
         "gb6_multi": 3860,
@@ -6174,8 +6183,8 @@
       "maxClockGHz": 3.2,
       "gpu": "Adreno 730",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 7.45,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1741,
         "gb6_multi": 4584,
@@ -6209,8 +6218,8 @@
       "maxClockGHz": 3.2,
       "gpu": "Adreno 740",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 8.52,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2005,
         "gb6_multi": 5203,
@@ -6244,8 +6253,8 @@
       "maxClockGHz": 3.3,
       "gpu": "Adreno 750",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 7.83,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2199,
         "gb6_multi": 6749,
@@ -6279,8 +6288,8 @@
       "maxClockGHz": 4.32,
       "gpu": "Adreno 830",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 10.7,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3078,
         "gb6_multi": 9273,
@@ -6314,8 +6323,8 @@
       "maxClockGHz": 4.6,
       "gpu": "Adreno 840",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 11.2,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3631,
         "gb6_multi": 10949,
@@ -6349,8 +6358,8 @@
       "maxClockGHz": 5.0,
       "gpu": "Adreno 850",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 10,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3999,
         "gb6_multi": 11409,
@@ -6384,8 +6393,8 @@
       "maxClockGHz": null,
       "gpu": "Adreno 845",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 10,
+      "maxPowerKind": "estimate",
       "bench": {
         "gb6_single": null,
         "gb6_multi": null,
@@ -6398,7 +6407,7 @@
         "https://www.techpowerup.com/352964/qualcomm-unveils-the-snapdragon-8-elite-extreme-gen-6-and-snapdragon-8-elite-gen-6",
         "https://gadgets.beebom.com/news/xiaomi-18-pro-geekbench-result-reveals-snapdragon-8-elite-gen-6"
       ],
-      "notes": "Announced 2026-09-22 alongside Extreme Gen 6 (standard tier, e.g. Xiaomi 18 Pro). No verified GB6 averages found (only leaked Geekbench 7 runs); core config/clock not verified; GPU name from Geekbench listing report"
+      "notes": "Announced 2026-09-22 alongside Extreme Gen 6 (standard tier, e.g. Xiaomi 18 Pro). No verified GB6 averages found (only leaked Geekbench 7 runs); core config/clock not verified; GPU name from Geekbench listing report Max power is an estimate: same as Snapdragon 8 Elite Extreme Gen 6 (10 W whole-phone in Geekbench)."
     },
     {
       "id": "qualcomm-snapdragon-8-gen-5",
@@ -6418,8 +6427,8 @@
       "maxClockGHz": 3.8,
       "gpu": "Adreno 829",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 12.5,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2886,
         "gb6_multi": 9550,
@@ -6453,8 +6462,8 @@
       "maxClockGHz": 2.91,
       "gpu": "Adreno 725",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 4.6,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1687,
         "gb6_multi": 4378,
@@ -6488,8 +6497,8 @@
       "maxClockGHz": 2.8,
       "gpu": "Adreno 732",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 5.29,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1869,
         "gb6_multi": 5067,
@@ -6523,8 +6532,8 @@
       "maxClockGHz": 3.0,
       "gpu": "Adreno 735",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 7.19,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1930,
         "gb6_multi": 4879,
@@ -6558,8 +6567,8 @@
       "maxClockGHz": 3.2,
       "gpu": "Adreno 825",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 12.4,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2132,
         "gb6_multi": 6812,
@@ -6593,8 +6602,8 @@
       "maxClockGHz": 3.0,
       "gpu": "Mali-G77 MC9",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 4.3,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1111,
         "gb6_multi": 2872,
@@ -6628,8 +6637,8 @@
       "maxClockGHz": 2.85,
       "gpu": "Mali-G610 MC6",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 5.9,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1279,
         "gb6_multi": 4099,
@@ -6663,8 +6672,8 @@
       "maxClockGHz": 3.05,
       "gpu": "Mali-G710 MC10",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 9.78,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1608,
         "gb6_multi": 4482,
@@ -6698,8 +6707,8 @@
       "maxClockGHz": 3.05,
       "gpu": "Immortalis-G715 MC11",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 8.29,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1715,
         "gb6_multi": 4593,
@@ -6733,8 +6742,8 @@
       "maxClockGHz": 3.25,
       "gpu": "Immortalis-G720 MC12",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 6.2,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2207,
         "gb6_multi": 7408,
@@ -6768,8 +6777,8 @@
       "maxClockGHz": 3.62,
       "gpu": "Immortalis-G925 MC12",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 8.21,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2597,
         "gb6_multi": 8109,
@@ -6803,8 +6812,8 @@
       "maxClockGHz": 4.21,
       "gpu": "Mali-G1-Ultra MC12",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 9.3,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3397,
         "gb6_multi": 10187,
@@ -6838,8 +6847,8 @@
       "maxClockGHz": 4.55,
       "gpu": "Mali G2-Ultra NX MP12",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 8.14,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3469,
         "gb6_multi": 10429,
@@ -6908,8 +6917,8 @@
       "maxClockGHz": 2.8,
       "gpu": "Xclipse 920",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 7.01,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1601,
         "gb6_multi": 3938,
@@ -6943,8 +6952,8 @@
       "maxClockGHz": 3.2,
       "gpu": "Xclipse 940",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 9.59,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2066,
         "gb6_multi": 6534,
@@ -6978,8 +6987,8 @@
       "maxClockGHz": 3.3,
       "gpu": "Xclipse 950",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 4.8,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2364,
         "gb6_multi": 8063,
@@ -7013,8 +7022,8 @@
       "maxClockGHz": 3.8,
       "gpu": "Xclipse 960",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 8.27,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 3076,
         "gb6_multi": 10487,
@@ -7048,8 +7057,8 @@
       "maxClockGHz": 2.8,
       "gpu": "Mali-G78 MP20",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 5.64,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1491,
         "gb6_multi": 3667,
@@ -7083,8 +7092,8 @@
       "maxClockGHz": 2.85,
       "gpu": "Mali-G710 MP7",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 7.34,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1450,
         "gb6_multi": 3600,
@@ -7118,8 +7127,8 @@
       "maxClockGHz": 2.91,
       "gpu": "Mali-G715 MP7",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 6.29,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1676,
         "gb6_multi": 4317,
@@ -7153,8 +7162,8 @@
       "maxClockGHz": 3.1,
       "gpu": "Mali-G715 MP7",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 7.39,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 1874,
         "gb6_multi": 4519,
@@ -7188,8 +7197,8 @@
       "maxClockGHz": 3.78,
       "gpu": "PowerVR DXT-48-1536",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 6.37,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2308,
         "gb6_multi": 6108,
@@ -7223,8 +7232,8 @@
       "maxClockGHz": 4.11,
       "gpu": "PowerVR CXTP-48-1536",
       "tdpW": null,
-      "maxPowerW": null,
-      "maxPowerKind": null,
+      "maxPowerW": 6.85,
+      "maxPowerKind": "phone",
       "bench": {
         "gb6_single": 2704,
         "gb6_multi": 7256,

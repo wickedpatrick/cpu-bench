@@ -10,8 +10,9 @@ const state = {
   data: null,
   brands: new Set(),
   segments: new Set(),
-  metric: 'gb6_multi',
-  sortKey: 'gb6_multi',
+  cpuBench: 'gb6',
+  gpuBench: 'gpu_wlx',
+  sortKey: 'multi',
   sortDir: 'desc',
   query: '',
   showMissing: false,
@@ -20,7 +21,22 @@ const state = {
   profile: 'universal',
 };
 
-// Kolumny tabeli. "metric" = kolumna z paskiem dla aktualnie wybranej metryki.
+// Kolumny Single / Multi / GPU pokazują benchmark wybrany u góry strony.
+const CPU_BENCH = {
+  gb6: { label: 'Geekbench 6', single: 'gb6_single', multi: 'gb6_multi' },
+  cb2024: { label: 'Cinebench 2024', single: 'cb2024_single', multi: 'cb2024_multi' },
+};
+const GPU_BENCH = ['gpu_wlx', 'gpu_gb6'];
+const BENCH_COLS = ['single', 'multi', 'gpu'];
+
+function metricFor(key) {
+  if (key === 'gpu') return state.gpuBench;
+  return CPU_BENCH[state.cpuBench][key] ?? null;
+}
+// Pasek jest w kolumnie, po której sortujemy (albo w Multi).
+const barKey = () => (BENCH_COLS.includes(state.sortKey) ? state.sortKey : 'multi');
+const barMetric = () => metricFor(barKey());
+
 const COLUMNS = [
   { key: 'pick', label: '', sortable: false },
   { key: 'rank', label: '#', sortable: false },
@@ -28,16 +44,13 @@ const COLUMNS = [
   { key: 'segment', label: 'Segment', type: 'text' },
   { key: 'released', label: 'Premiera', type: 'text' },
   { key: 'cores', label: 'Rdzenie', type: 'num', num: true },
-  { key: 'metric', label: '', type: 'num', num: true },
   { key: 'power', label: 'Moc maks.', type: 'num', num: true },
-  { key: 'gb6_single', label: 'GB6 SC', type: 'num', num: true },
-  { key: 'gb6_multi', label: 'GB6 MC', type: 'num', num: true },
-  { key: 'cb2024_multi', label: 'CB24 MC', type: 'num', num: true },
-  { key: 'gpu_wlx', label: 'GPU WLE', type: 'num', num: true },
+  { key: 'single', label: 'Single', type: 'num', num: true },
+  { key: 'multi', label: 'Multi', type: 'num', num: true },
+  { key: 'gpu', label: 'GPU', type: 'num', num: true },
 ];
 
-// Zwykła kolumna wybranej metryki dublowałaby kolumnę z paskiem, więc ją pomijamy.
-const visibleColumns = () => COLUMNS.filter((c) => c.key !== state.metric);
+const visibleColumns = () => COLUMNS;
 
 const fmt = new Intl.NumberFormat('pl-PL');
 const fmtNum = (v) => (v == null ? '—' : fmt.format(v));
@@ -53,8 +66,7 @@ function value(cpu, key) {
     case 'released': return cpu.released ?? '';
     case 'cores': return cpu.cores?.total ?? null;
     case 'power': return cpu.maxPowerW ?? null;
-    case 'metric': return cpu.bench?.[state.metric] ?? null;
-    default: return cpu.bench?.[key] ?? null;
+    default: return BENCH_COLS.includes(key) ? (cpu.bench?.[metricFor(key)] ?? null) : null;
   }
 }
 
@@ -68,8 +80,15 @@ function readHash() {
   };
   state.brands = all('b', state.data.brands);
   state.segments = all('s', state.data.segments);
-  const m = p.get('m');
-  if (m && metricDef(m)) state.metric = m;
+  state.cpuBench = CPU_BENCH[p.get('cpu')] ? p.get('cpu') : 'gb6';
+  state.gpuBench = GPU_BENCH.includes(p.get('gpu')) ? p.get('gpu') : 'gpu_wlx';
+  // Stare linki: m=<metryka> wybierało benchmark i kolumnę z paskiem.
+  const legacy = p.get('m');
+  let legacySort = null;
+  if (GPU_BENCH.includes(legacy)) [state.gpuBench, legacySort] = [legacy, 'gpu'];
+  for (const [id, b] of Object.entries(CPU_BENCH)) {
+    if (legacy === b.single || legacy === b.multi) [state.cpuBench, legacySort] = [id, legacy === b.single ? 'single' : 'multi'];
+  }
   const sort = p.get('sort');
   if (sort) {
     const [k, d] = sort.split(':');
@@ -78,7 +97,8 @@ function readHash() {
       state.sortDir = d === 'asc' ? 'asc' : 'desc';
     }
   } else {
-    state.sortKey = state.metric;
+    state.sortKey = legacySort ?? 'multi';
+    state.sortDir = 'desc';
   }
   state.query = p.get('q') ?? '';
   state.showMissing = p.get('missing') === '1';
@@ -93,8 +113,9 @@ function writeHash() {
   const d = state.data;
   if (state.brands.size !== d.brands.length) p.set('b', [...state.brands].join(','));
   if (state.segments.size !== d.segments.length) p.set('s', [...state.segments].join(','));
-  if (state.metric !== 'gb6_multi') p.set('m', state.metric);
-  if (!(state.sortKey === state.metric && state.sortDir === 'desc')) p.set('sort', `${state.sortKey}:${state.sortDir}`);
+  if (state.cpuBench !== 'gb6') p.set('cpu', state.cpuBench);
+  if (state.gpuBench !== 'gpu_wlx') p.set('gpu', state.gpuBench);
+  if (!(state.sortKey === 'multi' && state.sortDir === 'desc')) p.set('sort', `${state.sortKey}:${state.sortDir}`);
   if (state.query) p.set('q', state.query);
   if (state.showMissing) p.set('missing', '1');
   if (state.compare.length) p.set('c', state.compare.join(','));
@@ -122,7 +143,7 @@ function filtered() {
   return state.data.cpus.filter((c) => {
     if (!state.brands.has(c.brand)) return false;
     if (!state.segments.has(c.segment)) return false;
-    if (!state.showMissing && c.bench?.[state.metric] == null) return false;
+    if (!state.showMissing && c.bench?.[barMetric()] == null) return false;
     if (ts.length && !matches(haystack(c), ts) && !matchedDevices(c).length) return false;
     return true;
   });
@@ -179,23 +200,19 @@ function renderChips() {
 }
 
 function setupControls() {
-  const sel = $('#metric');
-  sel.replaceChildren(
-    ...state.data.metrics.map((m) => {
-      const o = document.createElement('option');
-      o.value = m.id;
-      o.textContent = m.label;
-      return o;
-    }),
-  );
-  sel.value = state.metric;
-  sel.addEventListener('change', () => {
-    const prev = state.metric;
-    state.metric = sel.value;
-    if (state.sortKey === prev || state.sortKey === 'metric') {
-      state.sortKey = state.metric;
-      state.sortDir = 'desc';
-    }
+  const option = (value, text) => Object.assign(document.createElement('option'), { value, textContent: text });
+  const cpuSel = $('#cpuBench');
+  cpuSel.replaceChildren(...Object.entries(CPU_BENCH).map(([id, b]) => option(id, b.label)));
+  const gpuSel = $('#gpuBench');
+  gpuSel.replaceChildren(...GPU_BENCH.map((id) => option(id, metricDef(id).label.replace(/^GPU · /, ''))));
+  cpuSel.value = state.cpuBench;
+  gpuSel.value = state.gpuBench;
+  cpuSel.addEventListener('change', () => {
+    state.cpuBench = cpuSel.value;
+    update();
+  });
+  gpuSel.addEventListener('change', () => {
+    state.gpuBench = gpuSel.value;
     update();
   });
 
@@ -215,7 +232,8 @@ function setupControls() {
 
   window.addEventListener('hashchange', () => {
     readHash();
-    sel.value = state.metric;
+    cpuSel.value = state.cpuBench;
+    gpuSel.value = state.gpuBench;
     search.value = state.query;
     miss.checked = state.showMissing;
     update(false);
@@ -224,24 +242,25 @@ function setupControls() {
 
 // ---------- Table ----------
 function renderTable(rows) {
-  const m = metricDef(state.metric);
+  const bar = barKey();
   const thead = $('#table thead');
   const tr = document.createElement('tr');
   const cols = visibleColumns();
   for (const col of cols) {
     const th = document.createElement('th');
-    th.textContent = col.key === 'metric' ? m.short : col.label;
+    th.textContent = col.label;
     if (col.num) th.classList.add('num');
-    if (col.key === 'metric') th.style.textAlign = 'left';
+    if (BENCH_COLS.includes(col.key)) th.title = metricDef(metricFor(col.key)).label;
+    if (col.key === bar) th.style.textAlign = 'left';
     if (col.sortable !== false) {
       th.tabIndex = 0;
-      const active = state.sortKey === col.key || (col.key === 'metric' && state.sortKey === state.metric);
+      const active = state.sortKey === col.key;
       if (active) {
         th.setAttribute('aria-sort', state.sortDir === 'asc' ? 'ascending' : 'descending');
         th.classList.add('active');
       }
       const onSort = () => {
-        const key = col.key === 'metric' ? state.metric : col.key;
+        const key = col.key;
         if (state.sortKey === key) state.sortDir = state.sortDir === 'asc' ? 'desc' : 'asc';
         else {
           state.sortKey = key;
@@ -256,7 +275,7 @@ function renderTable(rows) {
   }
   thead.replaceChildren(tr);
 
-  const max = Math.max(1, ...rows.map((r) => r.bench?.[state.metric] ?? 0));
+  const max = Math.max(1, ...rows.map((r) => r.bench?.[barMetric()] ?? 0));
   const tbody = $('#table tbody');
   const frag = document.createDocumentFragment();
 
@@ -264,7 +283,7 @@ function renderTable(rows) {
     const row = document.createElement('tr');
     row.className = 'main';
     row.dataset.id = c.id;
-    const v = c.bench?.[state.metric];
+    const v = c.bench?.[barMetric()];
     const color = brandColor(c.brand);
     const cores = c.cores
       ? `${c.cores.total}${c.cores.threads && c.cores.threads !== c.cores.total ? ` / ${c.cores.threads}T` : ''}`
@@ -280,13 +299,13 @@ function renderTable(rows) {
       released: `<td class="muted">${esc(c.released ?? '—')}</td>`,
       cores: `<td class="num muted">${cores}</td>`,
       power: `<td class="num">${powerBadge(c)}</td>`,
-      metric: `<td class="bar-cell">${
+      [bar]: `<td class="bar-cell">${
         v == null
           ? '<span class="na">brak danych</span>'
           : `<div class="bar"><div class="track"><div class="fill" style="width:${((v / max) * 100).toFixed(1)}%;background:${color}"></div></div><span class="val">${fmtNum(v)}</span></div>`
       }</td>`,
     };
-    row.innerHTML = cols.map((col) => cells[col.key] ?? `<td class="num">${fmtNum(c.bench?.[col.key])}</td>`).join('');
+    row.innerHTML = cols.map((col) => cells[col.key] ?? `<td class="num">${fmtNum(value(c, col.key))}</td>`).join('');
     if (picked) row.classList.add('picked');
     const box = row.querySelector('.pick input');
     box.addEventListener('click', (e) => e.stopPropagation());

@@ -61,7 +61,8 @@ scripts/validate.py  sprawdza poprawność data/cpus.json
 
 `tdpW` to moc bazowa, `maxPowerW` to moc maksymalna, a `maxPowerKind` mówi, skąd pochodzi:
 `turbo` (Intel PL2), `ppt` (limit gniazda AMD), `ctdp` (górny zakres TDP według źródła; chwilowy pobór bywa wyższy),
-`device` (najwyższa wartość z testowanych urządzeń, u Apple sama część CPU).
+`device` (limit mocy z testowanych urządzeń: najwyższy albo, przy wielu laptopach, najczęstszy; u Apple sama część CPU),
+`phone` (pobór całego telefonu w Geekbenchu według Notebookchecka), `estimate` (szacunek, uzasadniony w `notes`).
 
 `devices` (opcjonalne, na razie tylko Apple) to lista urządzeń z danym chipem; szuka po niej wyszukiwarka.
 
@@ -73,8 +74,8 @@ python3 scripts/validate.py
 
 ## Widok w URL
 
-Filtry, metryka, sortowanie i wyszukiwanie zapisują się w hashu adresu, np.
-`#b=apple,intel&s=laptop&m=gb6_single&c=apple-m4,intel-core-ultra-7-365&p=dev`, więc widok można podlinkować.
+Filtry, wybrane benchmarki, sortowanie i wyszukiwanie zapisują się w hashu adresu, np.
+`#b=apple,intel&s=laptop&cpu=cb2024&gpu=gpu_gb6&sort=single:desc&c=apple-m4,intel-core-ultra-7-365&p=dev`, więc widok można podlinkować.
 Alt/Cmd + klik na chipie marki lub segmentu zostawia tylko ten jeden.
 
 ## Porównanie i rekomendacja

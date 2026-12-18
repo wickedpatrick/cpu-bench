@@ -15,7 +15,7 @@ def main() -> int:
     brands = {b["id"] for b in data["brands"]}
     segments = {s["id"] for s in data["segments"]}
     metrics = {m["id"] for m in data["metrics"]}
-    power_kinds = {"turbo", "ppt", "ctdp", "device"}
+    power_kinds = {"turbo", "ppt", "ctdp", "device", "phone", "estimate"}
     seen = set()
 
     for i, c in enumerate(data["cpus"]):
