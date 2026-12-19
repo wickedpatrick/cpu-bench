@@ -249,7 +249,7 @@ function renderTable(rows) {
   for (const col of cols) {
     const th = document.createElement('th');
     th.textContent = col.label;
-    if (col.num) th.classList.add('num');
+    if (col.num && !BENCH_COLS.includes(col.key)) th.classList.add('num');
     if (BENCH_COLS.includes(col.key)) th.title = metricDef(metricFor(col.key)).label;
     if (col.sortable !== false) {
       th.tabIndex = 0;
@@ -302,7 +302,7 @@ function renderTable(rows) {
       cores: `<td class="num muted">${cores}</td>`,
       power: `<td class="num">${powerBadge(c)}</td>`,
       ...Object.fromEntries(
-        BENCH_COLS.map((k) => [k, scoreCell(c.bench?.[metricFor(k)], maxes[k], color, k === bar)]),
+        BENCH_COLS.map((k) => [k, scoreCell(c.bench?.[metricFor(k)], maxes[k], k === bar)]),
       ),
     };
     row.innerHTML = cols.map((col) => cells[col.key] ?? `<td class="num">${fmtNum(value(c, col.key))}</td>`).join('');
@@ -479,9 +479,9 @@ async function route() {
   $('#gpuView').hidden = !gpu;
   document.body.classList.toggle('view-gpu', gpu);
   document.querySelectorAll('.tabs a').forEach((a) => a.setAttribute('aria-current', a.dataset.view === (gpu ? 'gpu' : 'cpu') ? 'page' : 'false'));
-  $('#vs').textContent = gpu ? 'NVIDIA · AMD · Apple' : 'Apple · Intel · AMD · Snapdragon · Android';
+  $('#vs').textContent = gpu ? 'NVIDIA · AMD · Apple · serwerownia' : 'Apple · Intel · AMD · Snapdragon · Android';
   $('#sub').textContent = gpu
-    ? 'Karty od GTX 660 i HD 7870 (2012) do RTX 5090, obok GPU Apple od M1. Grafika i lokalne AI.'
+    ? 'Karty od GTX 660 i HD 7870 (2012) do RTX 5090, GPU Apple od M1 i akceleratory z serwerowni (H100, B200, MI355X). Grafika i AI.'
     : 'Od Apple M1 (2020) do dziś. Laptopy, desktopy i telefony w jednym rankingu.';
   if (gpu) {
     const d = await showGpu();

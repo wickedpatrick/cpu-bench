@@ -106,7 +106,7 @@
         </div>
         <div class="group grow">
           <label class="label" for="gSearch">Szukaj</label>
-          <input id="gSearch" type="search" placeholder="np. 4090, 1080 Ti, RX 580, M4 Max, MacBook Air…" autocomplete="off">
+          <input id="gSearch" type="search" placeholder="np. 4090, 1080 Ti, RX 580, M4 Max, MacBook Air, H100…" autocomplete="off">
         </div>
         <div class="group">
           <span class="label">Bez wyniku</span>
@@ -131,7 +131,9 @@
     <footer class="foot">
       <p><b>Grafika.</b> Steel Nomad to aktualny test 3DMarka, który działa i na Windowsie, i na Macu, więc stawia karty NVIDII i AMD obok GPU Apple. Wyniki to mediany z bazy UL (twórców 3DMarka); dla Maców najlepszy Mac z daną konfiguracją GPU. Steel Nomad nie ruszy na kartach starszych niż GTX 900 i R9 390, a karty z 4 GB pamięci i mniej wypadają w nim gorzej niż w grach. Dla starszych kart wybierz u góry Time Spy: ranking UL z marca 2024, od GTX 660 i R9 270X (czyli HD 7870), ale bez kart z 2024 i nowszych i bez Maców.</p>
       <p><b>AI.</b> Lokalny model językowy Llama 2 7B (Q4_0) w llama.cpp: ile tokenów na sekundę generuje (to zależy głównie od przepustowości pamięci) i jak szybko czyta prompt (pp512, czysta moc obliczeniowa). Dla kart PC brany jest najlepszy wynik z tablic CUDA, Vulkan i ROCm, dla Maców Metal. Puste pole: nikt nie zgłosił wyniku albo karta za stara.</p>
-      <p><b>Moc</b> kart to moc całej karty według producenta: do 75 W chłodna (bez wtyczki zasilania), do 175 W ciepła, do 300 W grzeje, powyżej syczy. Apple nie podaje mocy samego GPU. Cena to cena premierowa (MSRP) w USD.</p>
+      <p><b>Serwerownia.</b> Akceleratory takie jak H100, B200 czy MI355X nie mają grafiki, a w llama.cpp (jeden użytkownik, mały model) wypadają jak mocna karta do gier, bo liczy się tam głównie przepustowość pamięci. Ich prawdziwą siłę pokazuje opcja <i>MLPerf Llama 2 70B</i>: oficjalne wyniki MLCommons (Inference v5.0–v6.0, Offline) dla dużego modelu i wielu zapytań naraz, przeliczone na jeden układ. Blackwell i MI350/MI355 liczą w FP4, starsze w FP8, więc część skoku to niższa precyzja.</p>
+      <p><b>Pamięć Maców</b> to zakres RAM-u do wyboru przy zakupie; GPU korzysta z tej samej pamięci co CPU, więc Mac z 128 GB uruchomi model, który nie zmieści się na żadnej karcie do gier. Obok przepustowość pamięci.</p>
+      <p><b>Moc</b> kart to moc całej karty według producenta: do 75 W chłodna (bez wtyczki zasilania), do 175 W ciepła, do 300 W grzeje, powyżej syczy (układy serwerowe biorą 700–1400 W na sztukę). Apple nie podaje mocy samego GPU. Cena to cena premierowa (MSRP) w USD.</p>
       <p>Dane: <code>data/gpus.json</code></p>
     </footer>
    </div>

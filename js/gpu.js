@@ -20,7 +20,7 @@ const state = {
 };
 
 const GFX = ['sn', 'ts'];
-const AI = ['llm_tg', 'llm_pp'];
+const AI = ['llm_tg', 'llm_pp', 'mlperf'];
 const BENCH_COLS = ['gfx', 'ai'];
 
 const COLUMNS = [
@@ -54,9 +54,16 @@ function value(g, key) {
   }
 }
 
+// Apple: zakres RAM-u (wspólnego z GPU), np. „48–128 GB”; karty: pojemność i typ.
+function memoryGB(m) {
+  if (!m.gb) return '?';
+  if (m.gbMin && m.gbMin !== m.gb) return `${m.gbMin}–${m.gb} GB`;
+  return `${m.gbMin === undefined || m.gbMin ? '' : 'do '}${m.gb} GB`;
+}
+
 function memoryText(g) {
   const m = g.memory ?? {};
-  if (m.shared) return `wspólna${m.bwGBs ? ` · ${m.bwGBs} GB/s` : ''}`;
+  if (g.brand === 'apple') return `${memoryGB(m)}${m.bwGBs ? ` · ${fmtNum(m.bwGBs)} GB/s` : ''}`;
   return m.gb ? `${m.gb} GB ${m.type ?? ''}` : '—';
 }
 
@@ -113,11 +120,11 @@ function matchedDevices(g) {
 
 function filtered() {
   const ts = terms();
-  const m = metricFor(barKey());
   return state.data.gpus.filter((g) => {
     if (!state.brands.has(g.brand)) return false;
     if (!state.segments.has(g.segment)) return false;
-    if (!state.showMissing && g.bench?.[m] == null) return false;
+    // Bez wyniku = brak obu pokazywanych liczb (grafiki i AI). Np. H100 nie ma grafiki, ale ma AI.
+    if (!state.showMissing && g.bench?.[state.gfx] == null && g.bench?.[state.ai] == null) return false;
     if (ts.length && !matches(haystack(g), ts) && !matchedDevices(g).length) return false;
     return true;
   });
@@ -194,7 +201,7 @@ function renderTable(rows) {
   for (const col of COLUMNS) {
     const th = document.createElement('th');
     th.textContent = col.label;
-    if (col.num) th.classList.add('num');
+    if (col.num && !BENCH_COLS.includes(col.key)) th.classList.add('num');
     if (BENCH_COLS.includes(col.key)) th.title = metricDef(metricFor(col.key)).label;
     if (col.sortable !== false) {
       th.tabIndex = 0;
@@ -235,8 +242,8 @@ function renderTable(rows) {
       memory: `<td class="num muted">${esc(memoryText(g))}</td>`,
       power: `<td class="num">${badge(g.powerW, g.powerKind, 'gpu')}</td>`,
       price: `<td class="num muted">${g.msrpUSD ? `$${fmtNum(g.msrpUSD)}` : '—'}</td>`,
-      gfx: scoreCell(g.bench?.[state.gfx], maxes.gfx, color, bar === 'gfx'),
-      ai: scoreCell(g.bench?.[state.ai], maxes.ai, color, bar === 'ai'),
+      gfx: scoreCell(g.bench?.[state.gfx], maxes.gfx, bar === 'gfx'),
+      ai: scoreCell(g.bench?.[state.ai], maxes.ai, bar === 'ai'),
     };
     row.innerHTML = COLUMNS.map((c) => cells[c.key]).join('');
     row.addEventListener('click', () => {
@@ -262,7 +269,13 @@ function detailRow(g) {
     <dl class="detail-grid">
       <div><dt>Producent</dt><dd>${esc(g.vendor)}</dd></div>
       <div><dt>Architektura</dt><dd>${esc(g.arch ?? '—')}</dd></div>
-      <div><dt>Pamięć</dt><dd>${m.shared ? `wspólna z CPU${m.bwGBs ? `, ${m.bwGBs} GB/s` : ''}` : `${m.gb ?? '?'} GB ${esc(m.type ?? '')}, szyna ${m.busBits ?? '?'} bit`}</dd></div>
+      <div><dt>Pamięć</dt><dd>${esc(
+        [
+          m.shared ? `${memoryGB(m)} wspólnej z CPU${m.type && m.type !== 'wspólna' ? ` (${m.type})` : ''}` : `${m.gb ?? '?'} GB ${m.type ?? ''}`,
+          m.busBits ? `szyna ${m.busBits} bit` : null,
+          m.bwGBs ? `${fmtNum(m.bwGBs)} GB/s` : null,
+        ].filter(Boolean).join(', '),
+      )}</dd></div>
       <div><dt>Moc</dt><dd>${g.powerW ? `${badge(g.powerW, g.powerKind, 'gpu')}<br><span class="hint">${kindText(g.powerKind)}</span>` : '—'}</dd></div>
       <div><dt>Cena premierowa</dt><dd>${g.msrpUSD ? `$${fmtNum(g.msrpUSD)}` : '—'}</dd></div>
       ${g.devices ? `<div><dt>Komputery</dt><dd>${esc(g.devices.join(', '))}</dd></div>` : ''}

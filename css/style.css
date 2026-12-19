@@ -154,16 +154,16 @@ td.name .brand-dot { display: inline-block; width: 9px; height: 9px; border-radi
 td.muted { color: var(--muted); }
 .seg { font-size: 12px; padding: 2px 8px; border-radius: var(--radius); background: var(--bg-2); border: 1px solid var(--line); color: var(--muted); }
 
-/* Wynik z paskiem w tle: --w długość, --c kolor marki. Kolumna sortowania ma mocniejszy pasek. */
+/* Wynik z paskiem w tle: liczba i pasek od lewej, jeden kolor dla wszystkich benchmarków (niebieski jak Intel).
+   --w długość paska; kolumna sortowania ma mocniejszy pasek. */
 td.score {
-  min-width: 116px; font-weight: 600;
-  --a: 16%;
-  background: linear-gradient(color-mix(in srgb, var(--c) var(--a), transparent), color-mix(in srgb, var(--c) var(--a), transparent))
-    left center / var(--w) calc(100% - 12px) no-repeat;
-  background-origin: content-box;
+  min-width: 116px; text-align: left; font-weight: 600; font-variant-numeric: tabular-nums;
+  --a: 18%;
+  background: linear-gradient(color-mix(in srgb, var(--intel) var(--a), transparent), color-mix(in srgb, var(--intel) var(--a), transparent))
+    left center / max(0px, calc(var(--w) - 6px)) calc(100% - 12px) no-repeat;
   padding-left: 8px;
 }
-td.score.on { --a: 38%; }
+td.score.on { --a: 40%; }
 .na { color: var(--muted); }
 
 tr.detail td { background: var(--bg-2); white-space: normal; padding: 14px 18px; }
