@@ -18,13 +18,18 @@
         <button type="button" data-theme-set="light">Jasny</button>
         <button type="button" data-theme-set="dark">Ciemny</button>
       </div>
-      <h1>CPU Bench <span class="vs">Apple · Intel · AMD · Snapdragon · Android</span></h1>
-      <p class="sub">Od Apple M1 (2020) do dziś. Laptopy, desktopy i telefony w jednym rankingu.</p>
+      <h1>CPU Bench <span class="vs" id="vs">Apple · Intel · AMD · Snapdragon · Android</span></h1>
+      <p class="sub" id="sub">Od Apple M1 (2020) do dziś. Laptopy, desktopy i telefony w jednym rankingu.</p>
       <p class="meta" id="meta"></p>
+      <nav class="tabs" aria-label="Widok">
+        <a href="#" data-view="cpu">Procesory</a>
+        <a href="#v=gpu" data-view="gpu">Karty graficzne i AI</a>
+      </nav>
     </div>
   </header>
 
   <main class="wrap">
+   <div id="cpuView">
     <section class="controls card">
       <div class="row">
         <div class="group">
@@ -76,6 +81,60 @@
       <p>Kolumny Single, Multi i GPU pokazują benchmarki wybrane u góry (pełna nazwa po najechaniu na nagłówek); pasek jest w kolumnie, po której sortujesz. Moc maks.: do 30 W chłodny, do 65 W ciepły, do 120 W grzeje, powyżej syczy. To limit producenta, limit z testowanych urządzeń albo (w telefonach) pobór całego telefonu, więc między markami porównuj ją orientacyjnie. Skąd pochodzi liczba, widać w szczegółach procesora.</p>
       <p>Dane: <code>data/cpus.json</code></p>
     </footer>
+   </div>
+
+   <div id="gpuView" hidden>
+    <section class="controls card">
+      <div class="row">
+        <div class="group">
+          <span class="label">Marka</span>
+          <div class="chips" id="gBrandChips"></div>
+        </div>
+        <div class="group">
+          <span class="label">Rodzaj</span>
+          <div class="chips" id="gSegmentChips"></div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="group">
+          <label class="label" for="gGfx">Grafika</label>
+          <select id="gGfx"></select>
+        </div>
+        <div class="group">
+          <label class="label" for="gAi">AI</label>
+          <select id="gAi"></select>
+        </div>
+        <div class="group grow">
+          <label class="label" for="gSearch">Szukaj</label>
+          <input id="gSearch" type="search" placeholder="np. 4090, 1080 Ti, RX 580, M4 Max, MacBook Air…" autocomplete="off">
+        </div>
+        <div class="group">
+          <span class="label">Bez wyniku</span>
+          <label class="toggle"><input type="checkbox" id="gShowMissing"> pokaż</label>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="chart-head">
+        <h2>Ranking kart</h2>
+        <span class="hint" id="gCount"></span>
+      </div>
+      <div class="table-wrap">
+        <table id="gTable">
+          <thead></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p><b>Grafika.</b> Steel Nomad to aktualny test 3DMarka, który działa i na Windowsie, i na Macu, więc stawia karty NVIDII i AMD obok GPU Apple. Wyniki to mediany z bazy UL (twórców 3DMarka); dla Maców najlepszy Mac z daną konfiguracją GPU. Steel Nomad nie ruszy na kartach starszych niż GTX 900 i R9 390, a karty z 4 GB pamięci i mniej wypadają w nim gorzej niż w grach. Dla starszych kart wybierz u góry Time Spy: ranking UL z marca 2024, od GTX 660 i R9 270X (czyli HD 7870), ale bez kart z 2024 i nowszych i bez Maców.</p>
+      <p><b>AI.</b> Lokalny model językowy Llama 2 7B (Q4_0) w llama.cpp: ile tokenów na sekundę generuje (to zależy głównie od przepustowości pamięci) i jak szybko czyta prompt (pp512, czysta moc obliczeniowa). Dla kart PC brany jest najlepszy wynik z tablic CUDA, Vulkan i ROCm, dla Maców Metal. Puste pole: nikt nie zgłosił wyniku albo karta za stara.</p>
+      <p><b>Moc</b> kart to moc całej karty według producenta: do 75 W chłodna (bez wtyczki zasilania), do 175 W ciepła, do 300 W grzeje, powyżej syczy. Apple nie podaje mocy samego GPU. Cena to cena premierowa (MSRP) w USD.</p>
+      <p>Dane: <code>data/gpus.json</code></p>
+    </footer>
+   </div>
   </main>
 
   <div class="cmp-bar" id="cmpBar" hidden></div>

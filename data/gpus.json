@@ -1,0 +1,4490 @@
+{
+  "updated": "2026-12-19",
+  "brands": [
+    {
+      "id": "nvidia",
+      "label": "NVIDIA",
+      "color": "var(--nvidia)"
+    },
+    {
+      "id": "amd",
+      "label": "AMD",
+      "color": "var(--amd)"
+    },
+    {
+      "id": "apple",
+      "label": "Apple",
+      "color": "var(--apple)"
+    }
+  ],
+  "segments": [
+    {
+      "id": "desktop",
+      "label": "Karta (PC)"
+    },
+    {
+      "id": "mac",
+      "label": "Mac (Apple Silicon)"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "sn",
+      "label": "3DMark Steel Nomad (DX12 / Metal)",
+      "short": "Steel Nomad",
+      "group": "gfx"
+    },
+    {
+      "id": "ts",
+      "label": "3DMark Time Spy Graphics (DX12, tylko PC)",
+      "short": "Time Spy",
+      "group": "gfx"
+    },
+    {
+      "id": "llm_tg",
+      "label": "AI · LLM generowanie (Llama 2 7B Q4_0, tokeny/s)",
+      "short": "LLM tok/s",
+      "group": "ai"
+    },
+    {
+      "id": "llm_pp",
+      "label": "AI · LLM prompt (Llama 2 7B Q4_0, pp512 tokeny/s)",
+      "short": "LLM prompt",
+      "group": "ai"
+    }
+  ],
+  "gpus": [
+    {
+      "id": "nvidia-geforce-gtx-660",
+      "name": "NVIDIA GeForce GTX 660",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2012-09",
+      "arch": "Kepler",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 140,
+      "powerKind": "board",
+      "msrpUSD": 229,
+      "bench": {
+        "sn": null,
+        "ts": 1311,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-660-ti",
+      "name": "NVIDIA GeForce GTX 660 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2012-08",
+      "arch": "Kepler",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 150,
+      "powerKind": "board",
+      "msrpUSD": 299,
+      "bench": {
+        "sn": null,
+        "ts": 1627,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-670",
+      "name": "NVIDIA GeForce GTX 670",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2012-05",
+      "arch": "Kepler",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 170,
+      "powerKind": "board",
+      "msrpUSD": 399,
+      "bench": {
+        "sn": null,
+        "ts": 1800,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-680",
+      "name": "NVIDIA GeForce GTX 680",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2012-03",
+      "arch": "Kepler",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 195,
+      "powerKind": "board",
+      "msrpUSD": 499,
+      "bench": {
+        "sn": null,
+        "ts": 1997,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-750",
+      "name": "NVIDIA GeForce GTX 750",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2014-02",
+      "arch": "Maxwell",
+      "memory": {
+        "gb": 1,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 55,
+      "powerKind": "board",
+      "msrpUSD": 119,
+      "bench": {
+        "sn": null,
+        "ts": 1044,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-750-ti",
+      "name": "NVIDIA GeForce GTX 750 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2014-02",
+      "arch": "Maxwell",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 60,
+      "powerKind": "board",
+      "msrpUSD": 149,
+      "bench": {
+        "sn": null,
+        "ts": 1264,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-760",
+      "name": "NVIDIA GeForce GTX 760",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2013-06",
+      "arch": "Kepler",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 170,
+      "powerKind": "board",
+      "msrpUSD": 249,
+      "bench": {
+        "sn": null,
+        "ts": 1666,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-770",
+      "name": "NVIDIA GeForce GTX 770",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2013-05",
+      "arch": "Kepler",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 230,
+      "powerKind": "board",
+      "msrpUSD": 399,
+      "bench": {
+        "sn": null,
+        "ts": 2140,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-780",
+      "name": "NVIDIA GeForce GTX 780",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2013-05",
+      "arch": "Kepler",
+      "memory": {
+        "gb": 3,
+        "type": "GDDR5",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 649,
+      "bench": {
+        "sn": null,
+        "ts": 2787,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-780-ti",
+      "name": "NVIDIA GeForce GTX 780 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2013-11",
+      "arch": "Kepler",
+      "memory": {
+        "gb": 3,
+        "type": "GDDR5",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 699,
+      "bench": {
+        "sn": null,
+        "ts": 3330,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-950",
+      "name": "NVIDIA GeForce GTX 950",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2015-08",
+      "arch": "Maxwell",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 90,
+      "powerKind": "board",
+      "msrpUSD": 159,
+      "bench": {
+        "sn": null,
+        "ts": 1875,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-960",
+      "name": "NVIDIA GeForce GTX 960",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2015-01",
+      "arch": "Maxwell",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 120,
+      "powerKind": "board",
+      "msrpUSD": 199,
+      "bench": {
+        "sn": 155,
+        "ts": 2281,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%20960+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-970",
+      "name": "NVIDIA GeForce GTX 970",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2014-09",
+      "arch": "Maxwell",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 145,
+      "powerKind": "board",
+      "msrpUSD": 329,
+      "bench": {
+        "sn": 338,
+        "ts": 3624,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%20970+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-980",
+      "name": "NVIDIA GeForce GTX 980",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2014-09",
+      "arch": "Maxwell",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 165,
+      "powerKind": "board",
+      "msrpUSD": 549,
+      "bench": {
+        "sn": 546,
+        "ts": 4336,
+        "llm_tg": 33.9,
+        "llm_pp": 186
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%20980+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-gtx-980-ti",
+      "name": "NVIDIA GeForce GTX 980 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2015-06",
+      "arch": "Maxwell",
+      "memory": {
+        "gb": 6,
+        "type": "GDDR5",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 649,
+      "bench": {
+        "sn": 1319,
+        "ts": 5764,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%20980%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-titan-x",
+      "name": "NVIDIA GeForce GTX Titan X",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2015-03",
+      "arch": "Maxwell",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR5",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 999,
+      "bench": {
+        "sn": 1249,
+        "ts": 5216,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%20Titan%20X+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1050",
+      "name": "NVIDIA GeForce GTX 1050",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2016-10",
+      "arch": "Pascal",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 75,
+      "powerKind": "board",
+      "msrpUSD": 109,
+      "bench": {
+        "sn": 113,
+        "ts": 1741,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201050+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1050-ti",
+      "name": "NVIDIA GeForce GTX 1050 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2016-10",
+      "arch": "Pascal",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 75,
+      "powerKind": "board",
+      "msrpUSD": 139,
+      "bench": {
+        "sn": 297,
+        "ts": 2338,
+        "llm_tg": 21.0,
+        "llm_pp": 136
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201050%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1060-3-gb",
+      "name": "NVIDIA GeForce GTX 1060 3 GB",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2016-08",
+      "arch": "Pascal",
+      "memory": {
+        "gb": 3,
+        "type": "GDDR5",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 120,
+      "powerKind": "board",
+      "msrpUSD": 199,
+      "bench": {
+        "sn": 156,
+        "ts": 3839,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201060%203%20GB+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1060-6-gb",
+      "name": "NVIDIA GeForce GTX 1060 6 GB",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2016-07",
+      "arch": "Pascal",
+      "memory": {
+        "gb": 6,
+        "type": "GDDR5",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 120,
+      "powerKind": "board",
+      "msrpUSD": 249,
+      "bench": {
+        "sn": 905,
+        "ts": 4199,
+        "llm_tg": 27.8,
+        "llm_pp": 417
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201060%206%20GB+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1070",
+      "name": "NVIDIA GeForce GTX 1070",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2016-06",
+      "arch": "Pascal",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 150,
+      "powerKind": "board",
+      "msrpUSD": 379,
+      "bench": {
+        "sn": 1339,
+        "ts": 6070,
+        "llm_tg": 41.5,
+        "llm_pp": 322
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201070+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1070-ti",
+      "name": "NVIDIA GeForce GTX 1070 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2017-11",
+      "arch": "Pascal",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 180,
+      "powerKind": "board",
+      "msrpUSD": 449,
+      "bench": {
+        "sn": 1467,
+        "ts": 6811,
+        "llm_tg": 42.9,
+        "llm_pp": 714
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201070%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1080",
+      "name": "NVIDIA GeForce GTX 1080",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2016-05",
+      "arch": "Pascal",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR5X",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 180,
+      "powerKind": "board",
+      "msrpUSD": 599,
+      "bench": {
+        "sn": 1631,
+        "ts": 7536,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201080+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1080-ti",
+      "name": "NVIDIA GeForce GTX 1080 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2017-03",
+      "arch": "Pascal",
+      "memory": {
+        "gb": 11,
+        "type": "GDDR5X",
+        "busBits": 352,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 699,
+      "bench": {
+        "sn": 2225,
+        "ts": 9876,
+        "llm_tg": 67.8,
+        "llm_pp": 1084
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201080%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-titan-xp",
+      "name": "NVIDIA GeForce Titan Xp",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2017-04",
+      "arch": "Pascal",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR5X",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 1199,
+      "bench": {
+        "sn": 2403,
+        "ts": 10168,
+        "llm_tg": 76.1,
+        "llm_pp": 1155
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20Titan%20Xp+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1650",
+      "name": "NVIDIA GeForce GTX 1650",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2019-04",
+      "arch": "Turing",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 75,
+      "powerKind": "board",
+      "msrpUSD": 149,
+      "bench": {
+        "sn": 320,
+        "ts": 3597,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201650+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1650-super",
+      "name": "NVIDIA GeForce GTX 1650 Super",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2019-11",
+      "arch": "Turing",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 100,
+      "powerKind": "board",
+      "msrpUSD": 159,
+      "bench": {
+        "sn": 323,
+        "ts": 4676,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201650%20Super+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1660",
+      "name": "NVIDIA GeForce GTX 1660",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2019-03",
+      "arch": "Turing",
+      "memory": {
+        "gb": 6,
+        "type": "GDDR5",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 120,
+      "powerKind": "board",
+      "msrpUSD": 219,
+      "bench": {
+        "sn": 1046,
+        "ts": 5414,
+        "llm_tg": 41.4,
+        "llm_pp": 149
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201660+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1660-super",
+      "name": "NVIDIA GeForce GTX 1660 Super",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2019-10",
+      "arch": "Turing",
+      "memory": {
+        "gb": 6,
+        "type": "GDDR6",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 125,
+      "powerKind": "board",
+      "msrpUSD": 229,
+      "bench": {
+        "sn": 1246,
+        "ts": 5980,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201660%20Super+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-gtx-1660-ti",
+      "name": "NVIDIA GeForce GTX 1660 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2019-02",
+      "arch": "Turing",
+      "memory": {
+        "gb": 6,
+        "type": "GDDR6",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 120,
+      "powerKind": "board",
+      "msrpUSD": 279,
+      "bench": {
+        "sn": 1307,
+        "ts": 6260,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20GTX%201660%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-2060",
+      "name": "NVIDIA GeForce RTX 2060",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2019-01",
+      "arch": "Turing",
+      "memory": {
+        "gb": 6,
+        "type": "GDDR6",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 160,
+      "powerKind": "board",
+      "msrpUSD": 349,
+      "bench": {
+        "sn": 1703,
+        "ts": 7493,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%202060+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-2060-super",
+      "name": "NVIDIA GeForce RTX 2060 Super",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2019-07",
+      "arch": "Turing",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 175,
+      "powerKind": "board",
+      "msrpUSD": 399,
+      "bench": {
+        "sn": 1984,
+        "ts": 8644,
+        "llm_tg": 60.0,
+        "llm_pp": 1420
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%202060%20Super+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-2070",
+      "name": "NVIDIA GeForce RTX 2070",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2018-10",
+      "arch": "Turing",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 175,
+      "powerKind": "board",
+      "msrpUSD": 499,
+      "bench": {
+        "sn": 2094,
+        "ts": 8886,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%202070+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-2070-super",
+      "name": "NVIDIA GeForce RTX 2070 Super",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2019-07",
+      "arch": "Turing",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 215,
+      "powerKind": "board",
+      "msrpUSD": 499,
+      "bench": {
+        "sn": 2383,
+        "ts": 10108,
+        "llm_tg": 88.1,
+        "llm_pp": 2088
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%202070%20Super+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-2080",
+      "name": "NVIDIA GeForce RTX 2080",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2018-09",
+      "arch": "Turing",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 215,
+      "powerKind": "board",
+      "msrpUSD": 699,
+      "bench": {
+        "sn": 2558,
+        "ts": 10976,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%202080+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-2080-super",
+      "name": "NVIDIA GeForce RTX 2080 Super",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2019-07",
+      "arch": "Turing",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 699,
+      "bench": {
+        "sn": 2727,
+        "ts": 11572,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%202080%20Super+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-2080-ti",
+      "name": "NVIDIA GeForce RTX 2080 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2018-09",
+      "arch": "Turing",
+      "memory": {
+        "gb": 11,
+        "type": "GDDR6",
+        "busBits": 352,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 999,
+      "bench": {
+        "sn": 3497,
+        "ts": 14644,
+        "llm_tg": 107.5,
+        "llm_pp": 2891
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%202080%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-titan-rtx",
+      "name": "NVIDIA GeForce Titan RTX",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2018-12",
+      "arch": "Turing",
+      "memory": {
+        "gb": 24,
+        "type": "GDDR6",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 280,
+      "powerKind": "board",
+      "msrpUSD": 2499,
+      "bench": {
+        "sn": 3829,
+        "ts": 15135,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20Titan%20RTX+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-3050",
+      "name": "NVIDIA GeForce RTX 3050",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2022-01",
+      "arch": "Ampere",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 130,
+      "powerKind": "board",
+      "msrpUSD": 249,
+      "bench": {
+        "sn": 1338,
+        "ts": 6230,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203050+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-3060",
+      "name": "NVIDIA GeForce RTX 3060",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2021-02",
+      "arch": "Ampere",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR6",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 170,
+      "powerKind": "board",
+      "msrpUSD": 329,
+      "bench": {
+        "sn": 1978,
+        "ts": 8745,
+        "llm_tg": 75.9,
+        "llm_pp": 2138
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203060+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-3060-ti",
+      "name": "NVIDIA GeForce RTX 3060 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2020-12",
+      "arch": "Ampere",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 200,
+      "powerKind": "board",
+      "msrpUSD": 399,
+      "bench": {
+        "sn": 2691,
+        "ts": 11641,
+        "llm_tg": 86.7,
+        "llm_pp": 2361
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203060%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-3070",
+      "name": "NVIDIA GeForce RTX 3070",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2020-10",
+      "arch": "Ampere",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 220,
+      "powerKind": "board",
+      "msrpUSD": 499,
+      "bench": {
+        "sn": 3182,
+        "ts": 13584,
+        "llm_tg": 78.7,
+        "llm_pp": 2113
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203070+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-3070-ti",
+      "name": "NVIDIA GeForce RTX 3070 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2021-06",
+      "arch": "Ampere",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6X",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 290,
+      "powerKind": "board",
+      "msrpUSD": 599,
+      "bench": {
+        "sn": 3501,
+        "ts": 14938,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203070%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-3080",
+      "name": "NVIDIA GeForce RTX 3080",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2020-09",
+      "arch": "Ampere",
+      "memory": {
+        "gb": 10,
+        "type": "GDDR6X",
+        "busBits": 320,
+        "shared": false
+      },
+      "powerW": 320,
+      "powerKind": "board",
+      "msrpUSD": 699,
+      "bench": {
+        "sn": 4442,
+        "ts": 17686,
+        "llm_tg": 139.7,
+        "llm_pp": 5014
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203080+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-3080-ti",
+      "name": "NVIDIA GeForce RTX 3080 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2021-06",
+      "arch": "Ampere",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR6X",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 350,
+      "powerKind": "board",
+      "msrpUSD": 1199,
+      "bench": {
+        "sn": 5092,
+        "ts": 19732,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203080%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-3090",
+      "name": "NVIDIA GeForce RTX 3090",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2020-09",
+      "arch": "Ampere",
+      "memory": {
+        "gb": 24,
+        "type": "GDDR6X",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 350,
+      "powerKind": "board",
+      "msrpUSD": 1499,
+      "bench": {
+        "sn": 5112,
+        "ts": 19878,
+        "llm_tg": 164.1,
+        "llm_pp": 5175
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203090+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-3090-ti",
+      "name": "NVIDIA GeForce RTX 3090 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2022-03",
+      "arch": "Ampere",
+      "memory": {
+        "gb": 24,
+        "type": "GDDR6X",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 450,
+      "powerKind": "board",
+      "msrpUSD": 1999,
+      "bench": {
+        "sn": 5763,
+        "ts": 21998,
+        "llm_tg": 171.2,
+        "llm_pp": 6567
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%203090%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4060",
+      "name": "NVIDIA GeForce RTX 4060",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2023-06",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 115,
+      "powerKind": "board",
+      "msrpUSD": 299,
+      "bench": {
+        "sn": 2309,
+        "ts": 10623,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204060+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4060-ti-8-gb",
+      "name": "NVIDIA GeForce RTX 4060 Ti 8 GB",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2023-05",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 160,
+      "powerKind": "board",
+      "msrpUSD": 399,
+      "bench": {
+        "sn": 2907,
+        "ts": 13501,
+        "llm_tg": 63.9,
+        "llm_pp": 3395
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204060%20Ti%208%20GB+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4060-ti-16-gb",
+      "name": "NVIDIA GeForce RTX 4060 Ti 16 GB",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2023-07",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 165,
+      "powerKind": "board",
+      "msrpUSD": 499,
+      "bench": {
+        "sn": 2905,
+        "ts": 13488,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204060%20Ti%2016%20GB+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4070",
+      "name": "NVIDIA GeForce RTX 4070",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2023-04",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR6X",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 200,
+      "powerKind": "board",
+      "msrpUSD": 599,
+      "bench": {
+        "sn": 3845,
+        "ts": 17869,
+        "llm_tg": 92.3,
+        "llm_pp": 3179
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204070+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4070-super",
+      "name": "NVIDIA GeForce RTX 4070 Super",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2024-01",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR6X",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 220,
+      "powerKind": "board",
+      "msrpUSD": 599,
+      "bench": {
+        "sn": 4650,
+        "ts": 21085,
+        "llm_tg": 108.7,
+        "llm_pp": 4608
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204070%20Super+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4070-ti",
+      "name": "NVIDIA GeForce RTX 4070 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2023-01",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR6X",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 285,
+      "powerKind": "board",
+      "msrpUSD": 799,
+      "bench": {
+        "sn": 5040,
+        "ts": 22798,
+        "llm_tg": 110.5,
+        "llm_pp": 4981
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204070%20Ti+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4070-ti-super",
+      "name": "NVIDIA GeForce RTX 4070 Ti Super",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2024-01",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6X",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 285,
+      "powerKind": "board",
+      "msrpUSD": 799,
+      "bench": {
+        "sn": 5588,
+        "ts": 24318,
+        "llm_tg": 132.3,
+        "llm_pp": 6925
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204070%20Ti%20Super+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4080",
+      "name": "NVIDIA GeForce RTX 4080",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2022-11",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6X",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 320,
+      "powerKind": "board",
+      "msrpUSD": 1199,
+      "bench": {
+        "sn": 6585,
+        "ts": 28207,
+        "llm_tg": 142.5,
+        "llm_pp": 8032
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204080+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4080-super",
+      "name": "NVIDIA GeForce RTX 4080 Super",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2024-01",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6X",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 320,
+      "powerKind": "board",
+      "msrpUSD": 999,
+      "bench": {
+        "sn": 6621,
+        "ts": 28515,
+        "llm_tg": 148.3,
+        "llm_pp": 8125
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204080%20Super+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-4090",
+      "name": "NVIDIA GeForce RTX 4090",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2022-10",
+      "arch": "Ada Lovelace",
+      "memory": {
+        "gb": 24,
+        "type": "GDDR6X",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 450,
+      "powerKind": "board",
+      "msrpUSD": 1599,
+      "bench": {
+        "sn": 9225,
+        "ts": 36523,
+        "llm_tg": 188.0,
+        "llm_pp": 11993
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%204090+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-5050",
+      "name": "NVIDIA GeForce RTX 5050",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2025-07",
+      "arch": "Blackwell",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 130,
+      "powerKind": "board",
+      "msrpUSD": 249,
+      "bench": {
+        "sn": 2323,
+        "ts": null,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%205050+review"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-5060",
+      "name": "NVIDIA GeForce RTX 5060",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2025-05",
+      "arch": "Blackwell",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR7",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 145,
+      "powerKind": "board",
+      "msrpUSD": 299,
+      "bench": {
+        "sn": 3178,
+        "ts": null,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%205060+review"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "nvidia-geforce-rtx-5060-ti-16-gb",
+      "name": "NVIDIA GeForce RTX 5060 Ti 16 GB",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2025-04",
+      "arch": "Blackwell",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR7",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 180,
+      "powerKind": "board",
+      "msrpUSD": 429,
+      "bench": {
+        "sn": 3622,
+        "ts": null,
+        "llm_tg": 93.5,
+        "llm_pp": 3737
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%205060%20Ti%2016%20GB+review",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-5070",
+      "name": "NVIDIA GeForce RTX 5070",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2025-03",
+      "arch": "Blackwell",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR7",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 549,
+      "bench": {
+        "sn": 5340,
+        "ts": null,
+        "llm_tg": 127.5,
+        "llm_pp": 5185
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%205070+review",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-5070-ti",
+      "name": "NVIDIA GeForce RTX 5070 Ti",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2025-02",
+      "arch": "Blackwell",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR7",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 300,
+      "powerKind": "board",
+      "msrpUSD": 749,
+      "bench": {
+        "sn": 6967,
+        "ts": null,
+        "llm_tg": 176.8,
+        "llm_pp": 6952
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%205070%20Ti+review",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-5080",
+      "name": "NVIDIA GeForce RTX 5080",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2025-01",
+      "arch": "Blackwell",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR7",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 360,
+      "powerKind": "board",
+      "msrpUSD": 999,
+      "bench": {
+        "sn": 8938,
+        "ts": null,
+        "llm_tg": 185.1,
+        "llm_pp": 8297
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%205080+review",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "nvidia-geforce-rtx-5090",
+      "name": "NVIDIA GeForce RTX 5090",
+      "vendor": "NVIDIA",
+      "brand": "nvidia",
+      "segment": "desktop",
+      "released": "2025-01",
+      "arch": "Blackwell",
+      "memory": {
+        "gb": 32,
+        "type": "GDDR7",
+        "busBits": 512,
+        "shared": false
+      },
+      "powerW": 575,
+      "powerKind": "board",
+      "msrpUSD": 1999,
+      "bench": {
+        "sn": 14636,
+        "ts": null,
+        "llm_tg": 290.0,
+        "llm_pp": 14073
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/NVIDIA%20GeForce%20RTX%205090+review",
+        "https://github.com/ggml-org/llama.cpp/discussions/15013"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. LLM: Llama 2 7B Q4_0, generowanie CUDA, prompt CUDA (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-r9-270x",
+      "name": "AMD Radeon R9 270X",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2013-10",
+      "arch": "GCN 1",
+      "memory": {
+        "gb": 2,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 180,
+      "powerKind": "board",
+      "msrpUSD": 199,
+      "bench": {
+        "sn": null,
+        "ts": 1772,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "= HD 7870 GHz Edition pod nową nazwą. Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-r9-280x",
+      "name": "AMD Radeon R9 280X",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2013-10",
+      "arch": "GCN 1",
+      "memory": {
+        "gb": 3,
+        "type": "GDDR5",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 299,
+      "bench": {
+        "sn": null,
+        "ts": 2336,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "= HD 7970 GHz Edition (2012) pod nową nazwą. Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-r9-290",
+      "name": "AMD Radeon R9 290",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2013-11",
+      "arch": "GCN 2",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 512,
+        "shared": false
+      },
+      "powerW": 275,
+      "powerKind": "board",
+      "msrpUSD": 399,
+      "bench": {
+        "sn": null,
+        "ts": 3686,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-r9-290x",
+      "name": "AMD Radeon R9 290X",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2013-10",
+      "arch": "GCN 2",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 512,
+        "shared": false
+      },
+      "powerW": 290,
+      "powerKind": "board",
+      "msrpUSD": 549,
+      "bench": {
+        "sn": null,
+        "ts": 3972,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-r9-380",
+      "name": "AMD Radeon R9 380",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2015-06",
+      "arch": "GCN 3",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 190,
+      "powerKind": "board",
+      "msrpUSD": 199,
+      "bench": {
+        "sn": null,
+        "ts": 2787,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-r9-390",
+      "name": "AMD Radeon R9 390",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2015-06",
+      "arch": "GCN 2",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR5",
+        "busBits": 512,
+        "shared": false
+      },
+      "powerW": 275,
+      "powerKind": "board",
+      "msrpUSD": 329,
+      "bench": {
+        "sn": 954,
+        "ts": 3957,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20R9%20390+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-r9-nano",
+      "name": "AMD Radeon R9 Nano",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2015-09",
+      "arch": "GCN 3",
+      "memory": {
+        "gb": 4,
+        "type": "HBM",
+        "busBits": 4096,
+        "shared": false
+      },
+      "powerW": 175,
+      "powerKind": "board",
+      "msrpUSD": 649,
+      "bench": {
+        "sn": null,
+        "ts": 4612,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-rx-460",
+      "name": "AMD Radeon RX 460",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2016-08",
+      "arch": "Polaris",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 75,
+      "powerKind": "board",
+      "msrpUSD": 109,
+      "bench": {
+        "sn": null,
+        "ts": 1728,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-rx-470",
+      "name": "AMD Radeon RX 470",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2016-08",
+      "arch": "Polaris",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 120,
+      "powerKind": "board",
+      "msrpUSD": 179,
+      "bench": {
+        "sn": 845,
+        "ts": 3698,
+        "llm_tg": 40.1,
+        "llm_pp": 207
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%20470+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-480",
+      "name": "AMD Radeon RX 480",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2016-06",
+      "arch": "Polaris",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 150,
+      "powerKind": "board",
+      "msrpUSD": 239,
+      "bench": {
+        "sn": 962,
+        "ts": 4167,
+        "llm_tg": 34.7,
+        "llm_pp": 249
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%20480+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-550",
+      "name": "AMD Radeon RX 550",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2017-04",
+      "arch": "Polaris",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 50,
+      "powerKind": "board",
+      "msrpUSD": 79,
+      "bench": {
+        "sn": null,
+        "ts": 1196,
+        "llm_tg": 10.2,
+        "llm_pp": 53
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-560",
+      "name": "AMD Radeon RX 560",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2017-05",
+      "arch": "Polaris",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 80,
+      "powerKind": "board",
+      "msrpUSD": 99,
+      "bench": {
+        "sn": null,
+        "ts": 1810,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku Steel Nomad: karta go nie uruchamia (za stare DirectX 12) albo UL nie ma mediany. Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-rx-570",
+      "name": "AMD Radeon RX 570",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2017-04",
+      "arch": "Polaris",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 150,
+      "powerKind": "board",
+      "msrpUSD": 169,
+      "bench": {
+        "sn": 883,
+        "ts": 3864,
+        "llm_tg": 37.4,
+        "llm_pp": 226
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%20570+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-580",
+      "name": "AMD Radeon RX 580",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2017-04",
+      "arch": "Polaris",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 185,
+      "powerKind": "board",
+      "msrpUSD": 229,
+      "bench": {
+        "sn": 1004,
+        "ts": 4359,
+        "llm_tg": 39.3,
+        "llm_pp": 258
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%20580+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-590",
+      "name": "AMD Radeon RX 590",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2018-11",
+      "arch": "Polaris",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR5",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 225,
+      "powerKind": "board",
+      "msrpUSD": 279,
+      "bench": {
+        "sn": 1079,
+        "ts": 4765,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%20590+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-rx-vega-56",
+      "name": "AMD Radeon RX Vega 56",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2017-08",
+      "arch": "Vega",
+      "memory": {
+        "gb": 8,
+        "type": "HBM2",
+        "busBits": 2048,
+        "shared": false
+      },
+      "powerW": 210,
+      "powerKind": "board",
+      "msrpUSD": 399,
+      "bench": {
+        "sn": 1514,
+        "ts": 6878,
+        "llm_tg": 50.2,
+        "llm_pp": 440
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%20Vega%2056+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-vega-64",
+      "name": "AMD Radeon RX Vega 64",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2017-08",
+      "arch": "Vega",
+      "memory": {
+        "gb": 8,
+        "type": "HBM2",
+        "busBits": 2048,
+        "shared": false
+      },
+      "powerW": 295,
+      "powerKind": "board",
+      "msrpUSD": 499,
+      "bench": {
+        "sn": 1675,
+        "ts": 7533,
+        "llm_tg": 63.4,
+        "llm_pp": 575
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%20Vega%2064+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-vii",
+      "name": "AMD Radeon VII",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2019-02",
+      "arch": "Vega",
+      "memory": {
+        "gb": 16,
+        "type": "HBM2",
+        "busBits": 4096,
+        "shared": false
+      },
+      "powerW": 300,
+      "powerKind": "board",
+      "msrpUSD": 699,
+      "bench": {
+        "sn": 2318,
+        "ts": 9283,
+        "llm_tg": 101.2,
+        "llm_pp": 1059
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20VII+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "Radeon VII. LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-5500-xt",
+      "name": "AMD Radeon RX 5500 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2019-12",
+      "arch": "RDNA",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 130,
+      "powerKind": "board",
+      "msrpUSD": 199,
+      "bench": {
+        "sn": 1023,
+        "ts": 4872,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%205500%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-rx-5600-xt",
+      "name": "AMD Radeon RX 5600 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2020-01",
+      "arch": "RDNA",
+      "memory": {
+        "gb": 6,
+        "type": "GDDR6",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 150,
+      "powerKind": "board",
+      "msrpUSD": 279,
+      "bench": {
+        "sn": 1663,
+        "ts": 7716,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%205600%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-rx-5700",
+      "name": "AMD Radeon RX 5700",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2019-07",
+      "arch": "RDNA",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 180,
+      "powerKind": "board",
+      "msrpUSD": 349,
+      "bench": {
+        "sn": 1852,
+        "ts": 8502,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%205700+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-rx-5700-xt",
+      "name": "AMD Radeon RX 5700 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2019-07",
+      "arch": "RDNA",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 225,
+      "powerKind": "board",
+      "msrpUSD": 399,
+      "bench": {
+        "sn": 2114,
+        "ts": 9497,
+        "llm_tg": 70.7,
+        "llm_pp": 530
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%205700%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6500-xt",
+      "name": "AMD Radeon RX 6500 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2022-01",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 4,
+        "type": "GDDR6",
+        "busBits": 64,
+        "shared": false
+      },
+      "powerW": 107,
+      "powerKind": "board",
+      "msrpUSD": 199,
+      "bench": {
+        "sn": 343,
+        "ts": 4930,
+        "llm_tg": 27.8,
+        "llm_pp": 255
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206500%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6600",
+      "name": "AMD Radeon RX 6600",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2021-10",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 132,
+      "powerKind": "board",
+      "msrpUSD": 329,
+      "bench": {
+        "sn": 1486,
+        "ts": 8087,
+        "llm_tg": 50.6,
+        "llm_pp": 758
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206600+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6600-xt",
+      "name": "AMD Radeon RX 6600 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2021-08",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 160,
+      "powerKind": "board",
+      "msrpUSD": 379,
+      "bench": {
+        "sn": 1792,
+        "ts": 9581,
+        "llm_tg": 53.9,
+        "llm_pp": 575
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206600%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6650-xt",
+      "name": "AMD Radeon RX 6650 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2022-05",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 180,
+      "powerKind": "board",
+      "msrpUSD": 399,
+      "bench": {
+        "sn": 1853,
+        "ts": 9920,
+        "llm_tg": 62.1,
+        "llm_pp": 1030
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206650%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6700-xt",
+      "name": "AMD Radeon RX 6700 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2021-03",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR6",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 230,
+      "powerKind": "board",
+      "msrpUSD": 479,
+      "bench": {
+        "sn": 2424,
+        "ts": 12775,
+        "llm_tg": 84.2,
+        "llm_pp": 1247
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206700%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6750-xt",
+      "name": "AMD Radeon RX 6750 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2022-05",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR6",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 549,
+      "bench": {
+        "sn": 2539,
+        "ts": 13504,
+        "llm_tg": 82.0,
+        "llm_pp": 1041
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206750%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6800",
+      "name": "AMD Radeon RX 6800",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2020-11",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 250,
+      "powerKind": "board",
+      "msrpUSD": 579,
+      "bench": {
+        "sn": 3181,
+        "ts": 16340,
+        "llm_tg": 101.5,
+        "llm_pp": 1594
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206800+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6800-xt",
+      "name": "AMD Radeon RX 6800 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2020-11",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 300,
+      "powerKind": "board",
+      "msrpUSD": 649,
+      "bench": {
+        "sn": 3669,
+        "ts": 19422,
+        "llm_tg": 100.3,
+        "llm_pp": 1753
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206800%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6900-xt",
+      "name": "AMD Radeon RX 6900 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2020-12",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 300,
+      "powerKind": "board",
+      "msrpUSD": 999,
+      "bench": {
+        "sn": 4055,
+        "ts": 20935,
+        "llm_tg": 108.0,
+        "llm_pp": 1901
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206900%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-6950-xt",
+      "name": "AMD Radeon RX 6950 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2022-05",
+      "arch": "RDNA 2",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 335,
+      "powerKind": "board",
+      "msrpUSD": 1099,
+      "bench": {
+        "sn": 4217,
+        "ts": 21434,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%206950%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-rx-7600",
+      "name": "AMD Radeon RX 7600",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2023-05",
+      "arch": "RDNA 3",
+      "memory": {
+        "gb": 8,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 165,
+      "powerKind": "board",
+      "msrpUSD": 269,
+      "bench": {
+        "sn": 2312,
+        "ts": 10960,
+        "llm_tg": 58.0,
+        "llm_pp": 1167
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%207600+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-7600-xt",
+      "name": "AMD Radeon RX 7600 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2024-01",
+      "arch": "RDNA 3",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 190,
+      "powerKind": "board",
+      "msrpUSD": 329,
+      "bench": {
+        "sn": 2355,
+        "ts": null,
+        "llm_tg": 53.0,
+        "llm_pp": 1100
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%207600%20XT+review",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879",
+        "https://github.com/ggml-org/llama.cpp/discussions/15021"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt ROCm (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-7700-xt",
+      "name": "AMD Radeon RX 7700 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2023-09",
+      "arch": "RDNA 3",
+      "memory": {
+        "gb": 12,
+        "type": "GDDR6",
+        "busBits": 192,
+        "shared": false
+      },
+      "powerW": 245,
+      "powerKind": "board",
+      "msrpUSD": 449,
+      "bench": {
+        "sn": 3322,
+        "ts": 17059,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%207700%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0"
+      ],
+      "notes": "Brak wyniku LLM w tablicach llama.cpp."
+    },
+    {
+      "id": "amd-radeon-rx-7800-xt",
+      "name": "AMD Radeon RX 7800 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2023-09",
+      "arch": "RDNA 3",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 263,
+      "powerKind": "board",
+      "msrpUSD": 499,
+      "bench": {
+        "sn": 4152,
+        "ts": 20003,
+        "llm_tg": 120.9,
+        "llm_pp": 2414
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%207800%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-7900-gre",
+      "name": "AMD Radeon RX 7900 GRE",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2023-07",
+      "arch": "RDNA 3",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 260,
+      "powerKind": "board",
+      "msrpUSD": 549,
+      "bench": {
+        "sn": 4805,
+        "ts": 21593,
+        "llm_tg": 116.1,
+        "llm_pp": 2336
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%207900%20GRE+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-7900-xt",
+      "name": "AMD Radeon RX 7900 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2022-12",
+      "arch": "RDNA 3",
+      "memory": {
+        "gb": 20,
+        "type": "GDDR6",
+        "busBits": 320,
+        "shared": false
+      },
+      "powerW": 315,
+      "powerKind": "board",
+      "msrpUSD": 899,
+      "bench": {
+        "sn": 5635,
+        "ts": 26461,
+        "llm_tg": 134.0,
+        "llm_pp": 3358
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%207900%20XT+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-7900-xtx",
+      "name": "AMD Radeon RX 7900 XTX",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2022-12",
+      "arch": "RDNA 3",
+      "memory": {
+        "gb": 24,
+        "type": "GDDR6",
+        "busBits": 384,
+        "shared": false
+      },
+      "powerW": 355,
+      "powerKind": "board",
+      "msrpUSD": 999,
+      "bench": {
+        "sn": 6866,
+        "ts": 30381,
+        "llm_tg": 182.6,
+        "llm_pp": 3727
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%207900%20XTX+review",
+        "https://web.archive.org/web/20240303194613/https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=DESKTOP&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-9060-xt-16-gb",
+      "name": "AMD Radeon RX 9060 XT 16 GB",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2025-06",
+      "arch": "RDNA 4",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 128,
+        "shared": false
+      },
+      "powerW": 160,
+      "powerKind": "board",
+      "msrpUSD": 349,
+      "bench": {
+        "sn": 3820,
+        "ts": null,
+        "llm_tg": 71.1,
+        "llm_pp": 2845
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%209060%20XT%2016%20GB+review",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-9070",
+      "name": "AMD Radeon RX 9070",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2025-03",
+      "arch": "RDNA 4",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 220,
+      "powerKind": "board",
+      "msrpUSD": 549,
+      "bench": {
+        "sn": 6312,
+        "ts": null,
+        "llm_tg": 119.7,
+        "llm_pp": 3164
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%209070+review",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "amd-radeon-rx-9070-xt",
+      "name": "AMD Radeon RX 9070 XT",
+      "vendor": "AMD",
+      "brand": "amd",
+      "segment": "desktop",
+      "released": "2025-03",
+      "arch": "RDNA 4",
+      "memory": {
+        "gb": 16,
+        "type": "GDDR6",
+        "busBits": 256,
+        "shared": false
+      },
+      "powerW": 304,
+      "powerKind": "board",
+      "msrpUSD": 599,
+      "bench": {
+        "sn": 7273,
+        "ts": null,
+        "llm_tg": 138.5,
+        "llm_pp": 6006
+      },
+      "sources": [
+        "https://benchmarks.ul.com/hardware/gpu/AMD%20Radeon%20RX%209070%20XT+review",
+        "https://github.com/ggml-org/llama.cpp/discussions/10879"
+      ],
+      "notes": "Brak Time Spy: ranking UL z Time Spy kończy się na marcu 2024. LLM: Llama 2 7B Q4_0, generowanie Vulkan, prompt Vulkan (najlepszy backend z tablic llama.cpp)."
+    },
+    {
+      "id": "apple-m5-ultra-80-core-gpu",
+      "name": "Apple M5 Ultra 80-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2026-08",
+      "arch": "Apple M5 Ultra",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 1228
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2026)"
+      ],
+      "bench": {
+        "sn": 8023,
+        "ts": null,
+        "llm_tg": 179.1,
+        "llm_pp": 4945
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2026 M5 Ultra, 80-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m3-ultra-80-core-gpu",
+      "name": "Apple M3 Ultra 80-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2025-03",
+      "arch": "Apple M3 Ultra",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 800
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2025)"
+      ],
+      "bench": {
+        "sn": 5521,
+        "ts": null,
+        "llm_tg": 92.1,
+        "llm_pp": 1471
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2025 M3 Ultra, 80-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m3-ultra-60-core-gpu",
+      "name": "Apple M3 Ultra 60-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2025-03",
+      "arch": "Apple M3 Ultra",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 800
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2025)"
+      ],
+      "bench": {
+        "sn": 4589,
+        "ts": null,
+        "llm_tg": 88.4,
+        "llm_pp": 1073
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2025 M3 Ultra, 60-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m5-max-40-core-gpu",
+      "name": "Apple M5 Max 40-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2026-03",
+      "arch": "Apple M5 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 614
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2026)",
+        "MacBook Pro 16\" (2026)"
+      ],
+      "bench": {
+        "sn": 4327,
+        "ts": null,
+        "llm_tg": 119.9,
+        "llm_pp": 3220
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2026 M5 Max, 40-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m2-ultra-76-core-gpu",
+      "name": "Apple M2 Ultra 76-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-06",
+      "arch": "Apple M2 Ultra",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 800
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2023)"
+      ],
+      "bench": {
+        "sn": 4207,
+        "ts": null,
+        "llm_tg": 94.3,
+        "llm_pp": 1238
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2023 M2 Ultra, 76-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m4-max-40-core-gpu",
+      "name": "Apple M4 Max 40-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2024-10",
+      "arch": "Apple M4 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 546
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2025)",
+        "MacBook Pro 14\" (2024)",
+        "MacBook Pro 16\" (2024)"
+      ],
+      "bench": {
+        "sn": 3671,
+        "ts": null,
+        "llm_tg": 83.1,
+        "llm_pp": 886
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2025 M4 Max, 40-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m5-max-32-core-gpu",
+      "name": "Apple M5 Max 32-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2026-03",
+      "arch": "Apple M5 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": null
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2026)",
+        "MacBook Pro 16\" (2026)"
+      ],
+      "bench": {
+        "sn": 3578,
+        "ts": null,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2026 M5 Max, 32-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. Brak wyniku LLM dla tej konfiguracji w tablicy llama.cpp."
+    },
+    {
+      "id": "apple-m2-ultra-60-core-gpu",
+      "name": "Apple M2 Ultra 60-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-06",
+      "arch": "Apple M2 Ultra",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 800
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2023)"
+      ],
+      "bench": {
+        "sn": 3530,
+        "ts": null,
+        "llm_tg": 88.6,
+        "llm_pp": 1014
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2023 M2 Ultra, 60-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m1-ultra-64-core-gpu",
+      "name": "Apple M1 Ultra 64-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2022-03",
+      "arch": "Apple M1 Ultra",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 800
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2022)"
+      ],
+      "bench": {
+        "sn": 3150,
+        "ts": null,
+        "llm_tg": 83.7,
+        "llm_pp": 1030
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2022 M1 Ultra, 64-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m3-max-40-core-gpu",
+      "name": "Apple M3 Max 40-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-10",
+      "arch": "Apple M3 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 400
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2023)",
+        "MacBook Pro 16\" (2023)"
+      ],
+      "bench": {
+        "sn": 2985,
+        "ts": null,
+        "llm_tg": 66.3,
+        "llm_pp": 760
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2023 M3 Max, 40-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m4-max-32-core-gpu",
+      "name": "Apple M4 Max 32-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2024-10",
+      "arch": "Apple M4 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 410
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2025)",
+        "MacBook Pro 14\" (2024)",
+        "MacBook Pro 16\" (2024)"
+      ],
+      "bench": {
+        "sn": 2934,
+        "ts": null,
+        "llm_tg": 70.0,
+        "llm_pp": 714
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2025 M4 Max, 32-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m1-ultra-48-core-gpu",
+      "name": "Apple M1 Ultra 48-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2022-03",
+      "arch": "Apple M1 Ultra",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 800
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2022)"
+      ],
+      "bench": {
+        "sn": 2560,
+        "ts": null,
+        "llm_tg": 74.9,
+        "llm_pp": 772
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2022 M1 Ultra, 48-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m5-pro-20-core-gpu",
+      "name": "Apple M5 Pro 20-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2026-03",
+      "arch": "Apple M5 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 307
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2026)",
+        "MacBook Pro 16\" (2026)"
+      ],
+      "bench": {
+        "sn": 2325,
+        "ts": null,
+        "llm_tg": 66.3,
+        "llm_pp": 1621
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2026 M5 Pro, 20-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m3-max-30-core-gpu",
+      "name": "Apple M3 Max 30-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-10",
+      "arch": "Apple M3 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 300
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2023)",
+        "MacBook Pro 16\" (2023)"
+      ],
+      "bench": {
+        "sn": 2319,
+        "ts": null,
+        "llm_tg": 56.6,
+        "llm_pp": 568
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2023 M3 Max, 30-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m2-max-38-core-gpu",
+      "name": "Apple M2 Max 38-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-01",
+      "arch": "Apple M2 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 400
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2023)",
+        "MacBook Pro 14\" (2023)",
+        "MacBook Pro 16\" (2023)"
+      ],
+      "bench": {
+        "sn": 2284,
+        "ts": null,
+        "llm_tg": 66.0,
+        "llm_pp": 671
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac Studio (2023 M2 Max, 38-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m5-pro-16-core-gpu",
+      "name": "Apple M5 Pro 16-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2026-03",
+      "arch": "Apple M5 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 307
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2026)"
+      ],
+      "bench": {
+        "sn": 1958,
+        "ts": null,
+        "llm_tg": 67.6,
+        "llm_pp": 1340
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2026 M5 Pro, 16-core GPU, 14\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m2-max-30-core-gpu",
+      "name": "Apple M2 Max 30-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-01",
+      "arch": "Apple M2 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 400
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2023)",
+        "MacBook Pro 14\" (2023)",
+        "MacBook Pro 16\" (2023)"
+      ],
+      "bench": {
+        "sn": 1903,
+        "ts": null,
+        "llm_tg": 61.0,
+        "llm_pp": 538
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2023 M2 Max, 30-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m4-pro-20-core-gpu",
+      "name": "Apple M4 Pro 20-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2024-10",
+      "arch": "Apple M4 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 273
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac mini (2024)",
+        "MacBook Pro 14\" (2024)",
+        "MacBook Pro 16\" (2024)"
+      ],
+      "bench": {
+        "sn": 1876,
+        "ts": null,
+        "llm_tg": 50.7,
+        "llm_pp": 440
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2024 M4 Pro, 20-core GPU, 14\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m1-max-32-core-gpu",
+      "name": "Apple M1 Max 32-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2021-10",
+      "arch": "Apple M1 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 400
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2022)",
+        "MacBook Pro 14\" (2021)",
+        "MacBook Pro 16\" (2021)"
+      ],
+      "bench": {
+        "sn": 1758,
+        "ts": null,
+        "llm_tg": 61.2,
+        "llm_pp": 530
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2021 M1 Max, 32-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m4-pro-16-core-gpu",
+      "name": "Apple M4 Pro 16-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2024-10",
+      "arch": "Apple M4 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 273
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac mini (2024)",
+        "MacBook Pro 14\" (2024)"
+      ],
+      "bench": {
+        "sn": 1596,
+        "ts": null,
+        "llm_tg": 49.6,
+        "llm_pp": 364
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac mini (2024 M4 Pro, 16-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m6-12-core-gpu",
+      "name": "Apple M6 12-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2026-08",
+      "arch": "Apple M6",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 170
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac mini (2026)"
+      ],
+      "bench": {
+        "sn": 1510,
+        "ts": null,
+        "llm_tg": 35.7,
+        "llm_pp": 989
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac mini (2026 M6, 12-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m1-max-24-core-gpu",
+      "name": "Apple M1 Max 24-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2021-10",
+      "arch": "Apple M1 Max",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 400
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac Studio (2022)",
+        "MacBook Pro 14\" (2021)",
+        "MacBook Pro 16\" (2021)"
+      ],
+      "bench": {
+        "sn": 1414,
+        "ts": null,
+        "llm_tg": 54.6,
+        "llm_pp": 400
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2021 M1 Max, 24-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m3-pro-18-core-gpu",
+      "name": "Apple M3 Pro 18-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-10",
+      "arch": "Apple M3 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 150
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2023)",
+        "MacBook Pro 16\" (2023)"
+      ],
+      "bench": {
+        "sn": 1351,
+        "ts": null,
+        "llm_tg": 30.7,
+        "llm_pp": 342
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2023 M3 Pro, 18-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m2-pro-19-core-gpu",
+      "name": "Apple M2 Pro 19-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-01",
+      "arch": "Apple M2 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 200
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac mini (2023)",
+        "MacBook Pro 14\" (2023)",
+        "MacBook Pro 16\" (2023)"
+      ],
+      "bench": {
+        "sn": 1184,
+        "ts": null,
+        "llm_tg": 38.9,
+        "llm_pp": 341
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac mini (2023 M2 Pro, 19-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m3-pro-14-core-gpu",
+      "name": "Apple M3 Pro 14-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-10",
+      "arch": "Apple M3 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 150
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2023)"
+      ],
+      "bench": {
+        "sn": 1147,
+        "ts": null,
+        "llm_tg": 30.6,
+        "llm_pp": 269
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2023 M3 Pro, 14-core GPU, 14\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m5-10-core-gpu",
+      "name": "Apple M5 10-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2025-10",
+      "arch": "Apple M5",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 154
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Air 13\" (2026)",
+        "MacBook Air 15\" (2026)",
+        "MacBook Pro 14\" (2025)"
+      ],
+      "bench": {
+        "sn": 1129,
+        "ts": null,
+        "llm_tg": 31.9,
+        "llm_pp": 723
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2025 M5, 10-core GPU, 14\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m2-pro-16-core-gpu",
+      "name": "Apple M2 Pro 16-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-01",
+      "arch": "Apple M2 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 200
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac mini (2023)",
+        "MacBook Pro 14\" (2023)"
+      ],
+      "bench": {
+        "sn": 1009,
+        "ts": null,
+        "llm_tg": 37.9,
+        "llm_pp": 294
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac mini (2023 M2 Pro, 16-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m5-8-core-gpu",
+      "name": "Apple M5 8-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2025-10",
+      "arch": "Apple M5",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": null
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Air 13\" (2026)"
+      ],
+      "bench": {
+        "sn": 940,
+        "ts": null,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Air (2026 M5, 8-core GPU, 13\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. Brak wyniku LLM dla tej konfiguracji w tablicy llama.cpp."
+    },
+    {
+      "id": "apple-m1-pro-16-core-gpu",
+      "name": "Apple M1 Pro 16-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2021-10",
+      "arch": "Apple M1 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 200
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2021)",
+        "MacBook Pro 16\" (2021)"
+      ],
+      "bench": {
+        "sn": 907,
+        "ts": null,
+        "llm_tg": 36.4,
+        "llm_pp": 266
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2021 M1 Pro, 16-core GPU, 16\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m4-10-core-gpu",
+      "name": "Apple M4 10-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2024-05",
+      "arch": "Apple M4",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 120
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac mini (2024)",
+        "MacBook Air 13\" (2025)",
+        "MacBook Air 15\" (2025)",
+        "MacBook Pro 14\" (2024)",
+        "iMac 24\" (2024)"
+      ],
+      "bench": {
+        "sn": 907,
+        "ts": null,
+        "llm_tg": 24.1,
+        "llm_pp": 221
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (Mac mini (2024 M4, 10-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m1-pro-14-core-gpu",
+      "name": "Apple M1 Pro 14-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2021-10",
+      "arch": "Apple M1 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 200
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Pro 14\" (2021)"
+      ],
+      "bench": {
+        "sn": 818,
+        "ts": null,
+        "llm_tg": 35.5,
+        "llm_pp": 233
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2021 M1 Pro, 14-core GPU, 14\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m4-8-core-gpu",
+      "name": "Apple M4 8-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2024-05",
+      "arch": "Apple M4",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": null
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Air 13\" (2025)",
+        "iMac 24\" (2024)"
+      ],
+      "bench": {
+        "sn": 762,
+        "ts": null,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Air (2025 M4, 8-core GPU, 13\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. Brak wyniku LLM dla tej konfiguracji w tablicy llama.cpp."
+    },
+    {
+      "id": "apple-m3-10-core-gpu",
+      "name": "Apple M3 10-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-10",
+      "arch": "Apple M3",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 100
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Air 13\" (2024)",
+        "MacBook Air 15\" (2024)",
+        "MacBook Pro 14\" (2023)",
+        "iMac 24\" (2023)"
+      ],
+      "bench": {
+        "sn": 753,
+        "ts": null,
+        "llm_tg": 21.3,
+        "llm_pp": 187
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2023 M3, 10-core GPU, 14\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m3-8-core-gpu",
+      "name": "Apple M3 8-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2023-10",
+      "arch": "Apple M3",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": null
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Air 15\" (2024)",
+        "iMac 24\" (2023)"
+      ],
+      "bench": {
+        "sn": 649,
+        "ts": null,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Air (2024 M3, 8-core GPU, 15\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. Brak wyniku LLM dla tej konfiguracji w tablicy llama.cpp."
+    },
+    {
+      "id": "apple-m2-10-core-gpu",
+      "name": "Apple M2 10-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2022-06",
+      "arch": "Apple M2",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 100
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac mini (2023)",
+        "MacBook Air 13\" (2022)",
+        "MacBook Air 15\" (2023)",
+        "MacBook Pro 13\" (2022)"
+      ],
+      "bench": {
+        "sn": 613,
+        "ts": null,
+        "llm_tg": 21.9,
+        "llm_pp": 180
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Pro (2022 M2, 10-core GPU, 13\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m2-8-core-gpu",
+      "name": "Apple M2 8-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2022-06",
+      "arch": "Apple M2",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 100
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Air 13\" (2022)"
+      ],
+      "bench": {
+        "sn": 506,
+        "ts": null,
+        "llm_tg": 21.7,
+        "llm_pp": 146
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Air (2022 M2, 8-core GPU, 13\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m1-8-core-gpu",
+      "name": "Apple M1 8-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2020-11",
+      "arch": "Apple M1",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 68
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "Mac mini (2020)",
+        "MacBook Air 13\" (2020)",
+        "MacBook Pro 13\" (2020)",
+        "iMac 24\" (2021)"
+      ],
+      "bench": {
+        "sn": 423,
+        "ts": null,
+        "llm_tg": 14.2,
+        "llm_pp": 118
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (iMac (2021 M1, 8-core GPU, 24\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-m1-7-core-gpu",
+      "name": "Apple M1 7-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2020-11",
+      "arch": "Apple M1",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": 68
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Air 13\" (2020)"
+      ],
+      "bench": {
+        "sn": 383,
+        "ts": null,
+        "llm_tg": 14.2,
+        "llm_pp": 108
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0",
+        "https://github.com/ggml-org/llama.cpp/discussions/4167"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Air (2020 M1, 7-core GPU, 13\")). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. LLM: Llama 2 7B Q4_0 na Metal (llama.cpp)."
+    },
+    {
+      "id": "apple-a18-pro-5-core-gpu",
+      "name": "Apple A18 Pro 5-core GPU",
+      "vendor": "Apple",
+      "brand": "apple",
+      "segment": "mac",
+      "released": "2024-09",
+      "arch": "Apple A18 Pro",
+      "memory": {
+        "gb": null,
+        "type": "wspólna",
+        "busBits": null,
+        "shared": true,
+        "bwGBs": null
+      },
+      "powerW": null,
+      "powerKind": null,
+      "msrpUSD": null,
+      "devices": [
+        "MacBook Neo (2026)"
+      ],
+      "bench": {
+        "sn": 379,
+        "ts": null,
+        "llm_tg": null,
+        "llm_pp": null
+      },
+      "sources": [
+        "https://benchmarks.ul.com/compare/best-gpus?amount=0&sortBy=SCORE&reverseOrder=true&types=MAC&minRating=0"
+      ],
+      "notes": "Steel Nomad: najlepszy Mac z tą konfiguracją (MacBook Neo (2026 A18 Pro, 5-core GPU)). Pamięć wspólna z CPU, więc na model AI zostaje prawie cała RAM komputera. Moc: Apple nie podaje mocy samego GPU. Brak wyniku LLM dla tej konfiguracji w tablicy llama.cpp."
+    }
+  ]
+}

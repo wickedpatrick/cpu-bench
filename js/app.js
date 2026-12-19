@@ -3,6 +3,8 @@
 
 import { renderCompare, MAX_COMPARE } from './compare.js';
 import { powerBadge, powerText } from './power.js';
+import { scoreCell } from './ui.js';
+import { showGpu } from './gpu.js';
 
 const $ = (sel, el = document) => el.querySelector(sel);
 
@@ -33,7 +35,7 @@ function metricFor(key) {
   if (key === 'gpu') return state.gpuBench;
   return CPU_BENCH[state.cpuBench][key] ?? null;
 }
-// Pasek jest w kolumnie, po której sortujemy (albo w Multi).
+// Mocniejszy pasek jest w kolumnie, po której sortujemy (albo w Multi).
 const barKey = () => (BENCH_COLS.includes(state.sortKey) ? state.sortKey : 'multi');
 const barMetric = () => metricFor(barKey());
 
@@ -229,15 +231,13 @@ function setupControls() {
     state.showMissing = miss.checked;
     update();
   });
+}
 
-  window.addEventListener('hashchange', () => {
-    readHash();
-    cpuSel.value = state.cpuBench;
-    gpuSel.value = state.gpuBench;
-    search.value = state.query;
-    miss.checked = state.showMissing;
-    update(false);
-  });
+function syncCpuControls() {
+  $('#cpuBench').value = state.cpuBench;
+  $('#gpuBench').value = state.gpuBench;
+  $('#search').value = state.query;
+  $('#showMissing').checked = state.showMissing;
 }
 
 // ---------- Table ----------
@@ -251,7 +251,6 @@ function renderTable(rows) {
     th.textContent = col.label;
     if (col.num) th.classList.add('num');
     if (BENCH_COLS.includes(col.key)) th.title = metricDef(metricFor(col.key)).label;
-    if (col.key === bar) th.style.textAlign = 'left';
     if (col.sortable !== false) {
       th.tabIndex = 0;
       const active = state.sortKey === col.key;
@@ -275,7 +274,10 @@ function renderTable(rows) {
   }
   thead.replaceChildren(tr);
 
-  const max = Math.max(1, ...rows.map((r) => r.bench?.[barMetric()] ?? 0));
+  // Pasek w tle liczby: długość względem najlepszego wyniku w kolumnie (wśród widocznych wierszy).
+  const maxes = Object.fromEntries(
+    BENCH_COLS.map((k) => [k, Math.max(1, ...rows.map((r) => r.bench?.[metricFor(k)] ?? 0))]),
+  );
   const tbody = $('#table tbody');
   const frag = document.createDocumentFragment();
 
@@ -299,11 +301,9 @@ function renderTable(rows) {
       released: `<td class="muted">${esc(c.released ?? '—')}</td>`,
       cores: `<td class="num muted">${cores}</td>`,
       power: `<td class="num">${powerBadge(c)}</td>`,
-      [bar]: `<td class="bar-cell">${
-        v == null
-          ? '<span class="na">brak danych</span>'
-          : `<div class="bar"><div class="track"><div class="fill" style="width:${((v / max) * 100).toFixed(1)}%;background:${color}"></div></div><span class="val">${fmtNum(v)}</span></div>`
-      }</td>`,
+      ...Object.fromEntries(
+        BENCH_COLS.map((k) => [k, scoreCell(c.bench?.[metricFor(k)], maxes[k], color, k === bar)]),
+      ),
     };
     row.innerHTML = cols.map((col) => cells[col.key] ?? `<td class="num">${fmtNum(value(c, col.key))}</td>`).join('');
     if (picked) row.classList.add('picked');
@@ -447,11 +447,50 @@ async function main() {
       Otwórz stronę przez serwer HTTP, np. <code>python3 -m http.server 8000</code> w katalogu repo.</div>`;
     return;
   }
-  const d = state.data;
-  $('#meta').textContent = `${d.cpus.length} procesorów · dane z ${d.updated}`;
   readHash();
   setupControls();
   compareObserver.observe($('#compare'));
+  setupTabs();
+  window.addEventListener('hashchange', route);
+  route();
+}
+
+// ---------- Widoki: procesory / karty graficzne ----------
+const isGpu = () => new URLSearchParams(location.hash.slice(1)).get('v') === 'gpu';
+const lastHash = { cpu: '#', gpu: '#v=gpu' };
+
+function setupTabs() {
+  document.querySelectorAll('.tabs a').forEach((a) =>
+    a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const target = a.dataset.view;
+      const current = isGpu() ? 'gpu' : 'cpu';
+      if (target === current) return;
+      // Zapamiętaj filtry bieżącego widoku, żeby powrót na zakładkę ich nie gubił.
+      lastHash[current] = location.hash || '#';
+      location.hash = lastHash[target];
+    }),
+  );
+}
+
+async function route() {
+  const gpu = isGpu();
+  $('#cpuView').hidden = gpu;
+  $('#gpuView').hidden = !gpu;
+  document.body.classList.toggle('view-gpu', gpu);
+  document.querySelectorAll('.tabs a').forEach((a) => a.setAttribute('aria-current', a.dataset.view === (gpu ? 'gpu' : 'cpu') ? 'page' : 'false'));
+  $('#vs').textContent = gpu ? 'NVIDIA · AMD · Apple' : 'Apple · Intel · AMD · Snapdragon · Android';
+  $('#sub').textContent = gpu
+    ? 'Karty od GTX 660 i HD 7870 (2012) do RTX 5090, obok GPU Apple od M1. Grafika i lokalne AI.'
+    : 'Od Apple M1 (2020) do dziś. Laptopy, desktopy i telefony w jednym rankingu.';
+  if (gpu) {
+    const d = await showGpu();
+    if (d) $('#meta').textContent = `${d.gpus.length} kart i GPU · dane z ${d.updated}`;
+    return;
+  }
+  $('#meta').textContent = `${state.data.cpus.length} procesorów · dane z ${state.data.updated}`;
+  readHash();
+  syncCpuControls();
   update(false);
 }
 

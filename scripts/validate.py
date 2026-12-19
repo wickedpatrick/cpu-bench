@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Sprawdza spójność data/cpus.json. Kod wyjścia 1 przy błędach."""
+"""Sprawdza spójność data/cpus.json i data/gpus.json. Kod wyjścia 1 przy błędach."""
 import json
 import re
 import sys
 from pathlib import Path
 
-PATH = Path(__file__).resolve().parent.parent / "data" / "cpus.json"
+DATA = Path(__file__).resolve().parent.parent / "data"
+PATH = DATA / "cpus.json"
+GPU_PATH = DATA / "gpus.json"
 
 
 def main() -> int:
@@ -61,5 +63,45 @@ def main() -> int:
     return 1 if errors else 0
 
 
+def check_gpus() -> int:
+    data = json.loads(GPU_PATH.read_text(encoding="utf-8"))
+    errors = []
+    brands = {b["id"] for b in data["brands"]}
+    segments = {s["id"] for s in data["segments"]}
+    metrics = {m["id"] for m in data["metrics"]}
+    seen = set()
+    for i, g in enumerate(data["gpus"]):
+        where = f"gpus[{i}] {g.get('id', '?')}"
+        for key in ("id", "name", "vendor", "brand", "segment", "bench", "memory"):
+            if key not in g:
+                errors.append(f"{where}: brak pola {key}")
+        if g.get("id") in seen:
+            errors.append(f"{where}: zduplikowane id")
+        seen.add(g.get("id"))
+        if g.get("brand") not in brands:
+            errors.append(f"{where}: nieznana marka {g.get('brand')}")
+        if g.get("segment") not in segments:
+            errors.append(f"{where}: nieznany rodzaj {g.get('segment')}")
+        if g.get("released") and not re.fullmatch(r"\d{4}-\d{2}", g["released"]):
+            errors.append(f"{where}: released musi mieć format YYYY-MM")
+        w, kind = g.get("powerW"), g.get("powerKind")
+        if (w is None) != (kind is None) or (w is not None and (not isinstance(w, (int, float)) or w <= 0 or kind != "board")):
+            errors.append(f"{where}: powerW > 0 z powerKind 'board' albo oba null")
+        bench = g.get("bench", {})
+        for k, v in bench.items():
+            if k not in metrics:
+                errors.append(f"{where}: nieznana metryka {k}")
+            elif v is not None and not (isinstance(v, (int, float)) and v > 0):
+                errors.append(f"{where}: {k} musi być liczbą > 0 albo null")
+        if any(v is not None for v in bench.values()) and not g.get("sources"):
+            errors.append(f"{where}: wyniki bez źródła")
+        if all(v is None for v in bench.values()):
+            errors.append(f"{where}: brak jakiegokolwiek wyniku")
+    for e in errors:
+        print("ERROR", e)
+    print(f"{len(data['gpus'])} kart i GPU, {len(errors)} błędów")
+    return 1 if errors else 0
+
+
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main() | check_gpus())

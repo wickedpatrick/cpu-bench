@@ -10,6 +10,7 @@
   --apple: #d9dde5;
   --intel: #3b82f6;
   --amd: #ef4444;
+  --nvidia: #76b900;
   --snapdragon: #a855f7;
   --android: #22c55e;
 
@@ -31,6 +32,7 @@
   --apple: #4b5563;
   --intel: #2563eb;
   --amd: #dc2626;
+  --nvidia: #4d7c0f;
   --snapdragon: #9333ea;
   --android: #16a34a;
   color-scheme: light;
@@ -47,6 +49,7 @@
     --apple: #4b5563;
     --intel: #2563eb;
     --amd: #dc2626;
+    --nvidia: #4d7c0f;
     --snapdragon: #9333ea;
     --android: #16a34a;
     color-scheme: light;
@@ -151,11 +154,16 @@ td.name .brand-dot { display: inline-block; width: 9px; height: 9px; border-radi
 td.muted { color: var(--muted); }
 .seg { font-size: 12px; padding: 2px 8px; border-radius: var(--radius); background: var(--bg-2); border: 1px solid var(--line); color: var(--muted); }
 
-td.bar-cell { min-width: 180px; width: 22%; }
-.bar { display: flex; align-items: center; gap: 10px; }
-.bar .track { flex: 1; height: 8px; border-radius: var(--radius); background: var(--bg-2); overflow: hidden; }
-.bar .fill { height: 100%; border-radius: var(--radius); }
-.bar .val { font-variant-numeric: tabular-nums; min-width: 56px; text-align: right; font-weight: 600; }
+/* Wynik z paskiem w tle: --w długość, --c kolor marki. Kolumna sortowania ma mocniejszy pasek. */
+td.score {
+  min-width: 116px; font-weight: 600;
+  --a: 16%;
+  background: linear-gradient(color-mix(in srgb, var(--c) var(--a), transparent), color-mix(in srgb, var(--c) var(--a), transparent))
+    left center / var(--w) calc(100% - 12px) no-repeat;
+  background-origin: content-box;
+  padding-left: 8px;
+}
+td.score.on { --a: 38%; }
 .na { color: var(--muted); }
 
 tr.detail td { background: var(--bg-2); white-space: normal; padding: 14px 18px; }
@@ -261,3 +269,12 @@ body.cmp-visible .cmp-bar { opacity: 0; pointer-events: none; transform: transla
 
 /* Urządzenia pasujące do wyszukiwania */
 td.name .dev { margin: 2px 0 0 17px; font-size: 12px; font-weight: 400; color: var(--muted); }
+
+/* Zakładki widoków */
+.tabs { display: flex; gap: 0; margin-top: 18px; border: 1px solid var(--line); width: fit-content; background: var(--card); }
+.tabs a { padding: 8px 16px; font-size: 14px; font-weight: 600; color: var(--muted); text-decoration: none; }
+.tabs a + a { border-left: 1px solid var(--line); }
+.tabs a:hover { color: var(--text); }
+.tabs a[aria-current="page"] { background: var(--accent); color: #fff; }
+.tabs a:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+body.view-gpu .cmp-bar { display: none; }
